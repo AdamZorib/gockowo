@@ -102,7 +102,7 @@ Zmarł 13 czerwca 1852 roku w Gockowie. [15](https://bibliotekacyfrowa.eu/dlib
 
 ### Noc 17 maja 1845 roku
 
-Siodlarz Alexander Bieber od kilku lat chodził po okolicznych wsiach. Szył i łatał, a w 1843 roku był karany za kradzież. Według listu gończego razem ze Starkiem, ubogim lokatorem z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) podpalił folwark w Gockowie, „aby przy tej okazji kraść”. Spłonęły wszystkie budynki gospodarcze, sprzęty i zwierzęta. Szkodę oceniono na co najmniej dziesięć tysięcy talarów. [17](https://www.digitale-sammlungen.de/de/view/bsb10531132?page=271)
+Siodlarz Alexander Bieber od kilku lat chodził po okolicznych wsiach. Szył i łatał, a w 1843 roku był karany za kradzież. Według listu gończego razem ze Starkiem, ubogim lokatorem z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), podpalił folwark w Gockowie, „aby przy tej okazji kraść”. Spłonęły wszystkie budynki gospodarcze, sprzęty i zwierzęta. Szkodę oceniono na co najmniej dziesięć tysięcy talarów. [17](https://www.digitale-sammlungen.de/de/view/bsb10531132?page=271)
 
 Bieber uciekł. Rysopis podawał spiczasty nos, „niespokojne spojrzenie”, zachowanie „przymilne” i zniekształcony palec. [16](https://www.digitale-sammlungen.de/de/view/bsb10767115?page=261) List gończy obiegł całe Niemcy. 5 lipca wydrukowano go w Landau, osiemset kilometrów stąd. Niepotrzebnie. Zbiega ujęto miesiąc wcześniej. [17](https://www.digitale-sammlungen.de/de/view/bsb10531132?page=271) [18](https://www.digitale-sammlungen.de/de/view/bsb10000656?page=603) Wyroku nie znaleźliśmy, nie wiemy więc, czy sąd potwierdził podejrzenia.
 
