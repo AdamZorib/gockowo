@@ -333,7 +333,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 150 | 13 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
 | 1905 | 176 | 11 domów. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 214 | 13 domów. Najwięcej w znanych nam źródłach. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 2002 | 207 | Spis powszechny. [65](https://www.polskawliczbach.pl/osada_Gockowo) |
 | 2010 | 99 | Osoby zameldowane w Gockowie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) |
+| 2021 | 179 | Spis powszechny. [65](https://www.polskawliczbach.pl/osada_Gockowo) |
 
 ### Imiona i nazwiska
 
@@ -381,7 +383,7 @@ W niemieckich wykazach szukaj zestawu *Gotzkau, Kreis Schlochau*, czasem zapisa
 
 Od 1874 roku urząd stanu cywilnego nosił nazwę Gotzkau. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Ewangelickie księgi z Gockowa zaczynały się w 1774 roku. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808) Wieś należała kolejno do Sierpowa, od 1827 roku do Olszanowa, a od 1894 roku do Rzeczenicy. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) [30](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) Nieliczni katolicy podlegali parafii w Nadziejewie. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -673,7 +675,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
    S. 488–489, nr 120 „Gotzkau”: 154 osoby, 11 domów, 64 urodzone na miejscu; w 1867 roku 136 osób. — Odczyt ze skanu · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/osada_Gockowo) · PL  
+   Mieszkańcy w spisach powszechnych: 207 w 2002 roku i 179 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
