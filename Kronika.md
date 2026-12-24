@@ -8,7 +8,7 @@ Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do
 
 ### Kopce w lesie
 
-Już w dziewiętnastym wieku miłośnik starożytności major Kasiski zauważył w okolicy kopce grobowe sprzed wielu stuleci. Na mapie z 1881 roku zaznaczył je trójkątami między Gockowem, Zalesiem i Grodziskiem. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=143) [2](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) Które leżały na ziemi Gockowa, z mapy nie widać.
+Już w dziewiętnastym wieku miłośnik starożytności major Kasiski zauważył w okolicy kopce grobowe sprzed wielu stuleci. Na mapie z 1881 roku zaznaczył je trójkątami między Gockowem, Zalesiem i [Grodziskiem](https://adamzorib.github.io/grodzisko/). [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=143) [2](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) Które leżały na ziemi Gockowa, z mapy nie widać.
 
 ![Trójkąty na mapie Kasiskiego](assets/kurhany1881.webp)
 
@@ -377,7 +377,7 @@ Osuszone łąki z jednym stawem. Najpewniej tu było jezioro z przywileju. [47
 
 ### Breńsk (Brenzig)
 
-Wieś przy drodze do Czarnego, założona w 1615 roku. Dziś siedziba wspólnego sołectwa. [4](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Wieś przy drodze do Czarnego, siedziba wspólnego sołectwa. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Ma [własną kronikę](https://adamzorib.github.io/brensk/).
 
 ### Zalesie (Richenwalde)
 
@@ -403,7 +403,7 @@ Tu jeździło się po listy, a od 1894 roku należało do parafii. [21](https:
 
 Siedziba parafii ewangelickiej w latach 1827–1894. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Gockowie z mapy
 
