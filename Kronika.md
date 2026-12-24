@@ -116,7 +116,7 @@ Gazeta z Palatynatu, z drugiego końca Niemiec, szuka siodlarza Biebera. Gdy j
 
 ### Córka generała
 
-7 października 1864 roku córka generała Ida wyszła w Gockowie za rotmistrza Ernsta von Münchowa. Później majątek należał do Münchowów. [45](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) Kilka lat później naliczono w nim 11 domów i 122 osoby. Dzieci chodziły do szkoły w Łoży, a po listy jeździło się do Rzeczenicy. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+7 października 1864 roku córka generała Ida wyszła w Gockowie za rotmistrza Ernsta von Münchowa. Później majątek należał do Münchowów. [45](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) W grudniu 1867 roku mieszkało w nim 136 osób, a cztery lata później 154, w 11 domach. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) Dzieci chodziły do szkoły w Łoży, a po listy jeździło się do Rzeczenicy. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
 
 ## 1871–1918 · Czternaście krów i nowe organy
 
@@ -326,7 +326,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1772 | 81 | Trzej dziedzice, chłop, karczmarz, tkacz i owczarz z rodzinami. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) |
 | 1818 | 88 | 19 domostw. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) |
-| 1868 | 122 | 11 domów. Data wydania książki, liczby są trochę starsze. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| przed 1867 | 122 | 11 domów. Druk z 1868 roku. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1867 | 136 | Spis powszechny. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1871 | 154 | 11 domów. 147 ewangelików, 6 katolików. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
 | 1885 | 145 | 61 mężczyzn i 84 kobiety, 11 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
 | 1895 | 150 | 13 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
 | 1905 | 176 | 11 domów. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
@@ -379,7 +381,7 @@ W niemieckich wykazach szukaj zestawu *Gotzkau, Kreis Schlochau*, czasem zapisa
 
 Od 1874 roku urząd stanu cywilnego nosił nazwę Gotzkau. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Ewangelickie księgi z Gockowa zaczynały się w 1774 roku. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808) Wieś należała kolejno do Sierpowa, od 1827 roku do Olszanowa, a od 1894 roku do Rzeczenicy. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) [30](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) Nieliczni katolicy podlegali parafii w Nadziejewie. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -668,7 +670,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [Dziennik Człuchowski, 7 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) · PL  
    S. 10–11: pałac w Gockowie na sprzedaż, rozmowa z sołtys Breńska, liczba mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
+   S. 488–489, nr 120 „Gotzkau”: 154 osoby, 11 domów, 64 urodzone na miejscu; w 1867 roku 136 osób. — Odczyt ze skanu · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
