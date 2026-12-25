@@ -24,6 +24,10 @@ W zamian Pecze miał stawiać się na wyprawy wojenne w lekkiej zbroi. Miał t
 
 Przywilej w wydaniu Paula Panskego z 1921 roku. W połowie tekstu słowa „der ackir doselbist crank ist”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+### Rzeka z lodowca
+
+Dlaczego ziemia w Gockowie była „chora”? Może przez lodowiec. W 1933 roku geograf Horst-Gotthard Ost opisał, jak pod koniec epoki lodowej płynęła tędy woda z topniejącego lodu. Szła z północy i z północnego wschodu i niosła piasek. Koło Gockowa trafiła na wyższy teren. Nie dała rady go zasypać, więc podcięła mu brzeg. Została po niej stroma krawędź, wysoka na piętnaście do dwudziestu metrów. [72](https://archive.org/details/IA41544325_0137/page/n17)
+
 ### Gdzie jest to jezioro?
 
 Kto dziś spojrzy na mapę, nie znajdzie jeziora Gockowo. Jest za to jego ślad. Na mapie z około 1800 roku na północny wschód od wsi widać wielkie bagno z kilkoma oczkami wody. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Na mapie z 1935 roku są tam łąki pocięte rowami i jeden podłużny staw. Obok stoi nazwa Seebruch, po polsku jeziorne bagno. [51](http://igrek.amzp.pl/TK25_2268)
@@ -152,6 +156,16 @@ Majątek prowadziła wdowa Ida, córka generała. [41](https://archive.org/detai
 
 W 1892 roku zarządca z Gockowa, porucznik Loeschke, poszedł na swoje. Kupił majątek w Małej Kloni za 135 tysięcy marek. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_211_245966)
 
+### Wojna na niby
+
+W 1895 roku pismo dla oficerów wydrukowało wzorcowy plan ćwiczeń koło obozu w Czarnem. Kapitan B. ma stać „na skrzyżowaniu dróg w Gockowie” dziesięć po ósmej rano. To tajne. Jego przeciwnik, kapitan A., rusza z obozu i dostaje kartkę z uwagami. Dwie pierwsze brzmią: „Nieprzyjaciel nosi opaski na hełmach. W żadnym razie nie wolno niszczyć pól”. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
+
+![Tajny rozkaz na niby](assets/u_manewry1895.webp)
+
+Plan ćwiczeń z pisma dla oficerów. W drugim wierszu: „am Wegeknoten in Gotzkau”, czyli na skrzyżowaniu dróg w Gockowie. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
+
+Czy tę wojnę na niby naprawdę rozegrano, nie wiemy.
+
 ### Młockarnia i koń
 
 W październiku 1897 roku na drodze do Łoży zginął robotnik Friedrich Michalke. Przejechała go młockarnia. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up) 17 sierpnia 1899 roku młody zarządca dóbr, baron von der Goltz, wracał konno z Czarnego z przyjacielem. Koń potknął się w szybkim biegu i jeździec spadł. Gazeta z Torunia napisała, że zginął na miejscu. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tydzień później inna gazeta to odwołała. Baron żył. Stopa uwięzła mu w strzemieniu i koń wlókł go, aż puścił rzemień. Miał pękniętą czaszkę i złamane kolano, ale zdrowiał. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
@@ -197,6 +211,12 @@ Mapa z 1935 roku jest dokładna jak plan. Folwark zbudowano w czworobok. Napr
 ### Wojna
 
 W 1942 roku w książce telefonicznej jest jeden numer z Gockowa: zarząd dóbr von Münchow. [53](https://archive.org/details/rtb-1-aach-berlichingen) W majątku pracowało wtedy osiemnastu Polaków. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) Nie znamy ich nazwisk. Nie mamy też sprawdzonej relacji z lutego 1945 roku, kiedy przez okolicę przeszedł front.
+
+### Samolot bez paliwa
+
+19 maja 1944 roku na trawie w Gotzkau wylądował wojskowy samolot. Skończyło mu się paliwo. Był to Fw 189, niemiecki samolot zwiadowczy z dwoma kadłubami, ale należał do Węgrów, wtedy sojuszników Niemiec. Z góry był jasnoszary, od spodu jasnoniebieski. [71](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48)
+
+Zbiegli się ludzie i ktoś zrobił zdjęcie. Pod skrzydłem stoi dwoje małych dzieci. Ktoś dorosły pochyla się za nimi. Dalej, przy kole i śmigle, stoi jeszcze kilka osób. [71](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48) Książka, w której wydrukowano zdjęcie, podaje tylko nazwę Gotzkau. Najpewniej to nasze Gockowo, bo drugiego nie znaleźliśmy. Dokąd leciał samolot, nie wiemy.
 
 ## Od 1945 · Minister, oborowa i pałac, którego nikt nie chciał
 
@@ -285,6 +305,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 VII 1890** — Śmierć rotmistrza von Münchowa. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
 
 **1 XI 1894** — Gockowo trafia do nowej parafii w Rzeczenicy. [31](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
+
+**1895** — Plan ćwiczeń wojskowych z Gockowem. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
 
 **X 1897** — Pod młockarnią ginie Friedrich Michalke. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
 
@@ -698,6 +720,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 70. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) · DE  
    S. 11: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+71. [George Punka, Focke-Wulf Fw 189 in Action, Squadron/Signal Publications, Carrollton 1993, s. 48](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48) · EN  
+   Zdjęcie i podpis: węgierski samolot Fw 189 wylądował w Gotzkau 19 maja 1944 roku, bo zabrakło mu paliwa. — Odczyt ze skanu · XII 2026
+
+72. [Horst-Gotthard Ost, Morphologische Studien im Drage- und Küddowgebiet, praca doktorska, Berlin 1933, s. 16–17](https://archive.org/details/IA41544325_0137/page/n17) · DE  
+   Piaski z epoki lodowej i stroma krawędź terenu koło Gockowa. — Odczyt ze skanu · XII 2026
+
+73. [„Neue Militärische Blätter”, t. 46, 1895, s. 259](https://archive.org/details/neuemilitrische10unkngoog/page/n272) · DE  
+   Wzorcowy plan ćwiczeń wojskowych między obozem w Czarnem a Gockowem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
