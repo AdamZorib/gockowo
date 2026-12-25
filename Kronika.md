@@ -216,7 +216,7 @@ W lipcu 1971 roku Katarzyna Podstawska, oborowa z Gockowa, pojechała do Belw
 
 ### „Pomóżcie odzyskać mój skarb”
 
-Wiosną 1985 roku do redakcji „Głosu Pomorza” przyszedł list z Gockowa. Dwa lata wcześniej mechanik z Człuchowa naprawił jednemu z mieszkańców telewizor i przy okazji zabrał do warsztatu radio. Awaria była drobna, „skala zachodziła jedna na drugą”. Pokwitowanie miało być następnego dnia. Radia nie było ani wtedy, ani przez dwa lata. W końcu mechanik oświadczył, że nie pamięta żadnego radia, i zażądał pokwitowania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
+Wiosną 1985 roku do redakcji „Głosu Pomorza” przyszedł list z Gockowa. Dwa lata wcześniej mechanik z [Człuchowa](https://adamzorib.github.io/czluchow/) naprawił jednemu z mieszkańców telewizor i przy okazji zabrał do warsztatu radio. Awaria była drobna, „skala zachodziła jedna na drugą”. Pokwitowanie miało być następnego dnia. Radia nie było ani wtedy, ani przez dwa lata. W końcu mechanik oświadczył, że nie pamięta żadnego radia, i zażądał pokwitowania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
 
 „Nie mogę sobie tego darować”, pisał właściciel. To radio dostał kiedyś jako nagrodę od tej samej gazety, za pierwsze miejsce w konkursie. Dlatego właśnie do niej napisał. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) Czy radio wróciło, nie wiemy.
 
