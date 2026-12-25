@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Chora ziemia i jezioro na dodatek
 
-Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do Czarnego. Jest tu park, stary pałac i rząd domów. Do 1945 roku osada nazywała się Gotzkau i przez prawie sześć wieków należała do szlachty. [49](https://igrek.amzp.pl/TK25_2268) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do Czarnego. Jest tu park, stary pałac i rząd domów. Do 1945 roku osada nazywała się Gotzkau i przez prawie sześć wieków należała do szlachty. [49](http://igrek.amzp.pl/TK25_2268) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Kopce w lesie
 
@@ -26,7 +26,7 @@ Przywilej w wydaniu Paula Panskego z 1921 roku. W połowie tekstu słowa „
 
 ### Gdzie jest to jezioro?
 
-Kto dziś spojrzy na mapę, nie znajdzie jeziora Gockowo. Jest za to jego ślad. Na mapie z około 1800 roku na północny wschód od wsi widać wielkie bagno z kilkoma oczkami wody. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Na mapie z 1935 roku są tam łąki pocięte rowami i jeden podłużny staw. Obok stoi nazwa Seebruch, po polsku jeziorne bagno. [49](https://igrek.amzp.pl/TK25_2268)
+Kto dziś spojrzy na mapę, nie znajdzie jeziora Gockowo. Jest za to jego ślad. Na mapie z około 1800 roku na północny wschód od wsi widać wielkie bagno z kilkoma oczkami wody. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Na mapie z 1935 roku są tam łąki pocięte rowami i jeden podłużny staw. Obok stoi nazwa Seebruch, po polsku jeziorne bagno. [49](http://igrek.amzp.pl/TK25_2268)
 
 Wygląda na to, że jezioro z przywileju powoli zarosło, a resztę wody odprowadzono rowami. Żadne źródło nie mówi tego wprost. To nasz wniosek z porównania map.
 
@@ -36,7 +36,7 @@ Mapa Schroettera. Na północny wschód od wsi rozległe mokradło, z którego 
 
 ![Seebruch, czyli jeziorne bagno](assets/seebruch1935.webp)
 
-Siatka rowów osusza łąki. W środku został podłużny staw. Nazwa po prawej pamięta o jeziorze. [49](https://igrek.amzp.pl/TK25_2268)
+Siatka rowów osusza łąki. W środku został podłużny staw. Nazwa po prawej pamięta o jeziorze. [49](http://igrek.amzp.pl/TK25_2268)
 
 ### Skąd nazwa?
 
@@ -186,7 +186,7 @@ W urzędzie w Gockowie zapisano śmierć żołnierzy z okolicy. Theodor Pijoc
 
 ### Osada z mapy
 
-Mapa z 1935 roku jest dokładna jak plan. Folwark zbudowano w czworobok. Naprzeciw stał dwór w parku. Dalej kościół, staw i cmentarz. Przy drodze do Zalesia stał rząd jednakowych domków, każdy z małym budynkiem z tyłu. Najpewniej mieszkali tam robotnicy. [49](https://igrek.amzp.pl/TK25_2268) Dziesięć lat wcześniej kościół dostał nowy dzwon. [48](https://archive.org/details/diehofglockengie0000schi)
+Mapa z 1935 roku jest dokładna jak plan. Folwark zbudowano w czworobok. Naprzeciw stał dwór w parku. Dalej kościół, staw i cmentarz. Przy drodze do Zalesia stał rząd jednakowych domków, każdy z małym budynkiem z tyłu. Najpewniej mieszkali tam robotnicy. [49](http://igrek.amzp.pl/TK25_2268) Dziesięć lat wcześniej kościół dostał nowy dzwon. [48](https://archive.org/details/diehofglockengie0000schi)
 
 ### Wojna
 
@@ -395,11 +395,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Gockowem. Możesz przełą
 
 ### Gockowo (Gotzkau)
 
-Dwór, folwark, kościół i kilkanaście domów. Od 1367 roku ziemia szlachecka. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [49](https://igrek.amzp.pl/TK25_2268)
+Dwór, folwark, kościół i kilkanaście domów. Od 1367 roku ziemia szlachecka. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [49](http://igrek.amzp.pl/TK25_2268)
 
 ### Dawne jezioro (Seebruch)
 
-Osuszone łąki z jednym stawem. Najpewniej tu było jezioro z przywileju. [49](https://igrek.amzp.pl/TK25_2268) [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Osuszone łąki z jednym stawem. Najpewniej tu było jezioro z przywileju. [49](http://igrek.amzp.pl/TK25_2268) [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Breńsk (Brenzig)
 
@@ -437,15 +437,15 @@ Mapa pokazuje Gotzkau w 1935 roku. Zaczynamy przy dworze, a kończymy nad str
 
 ### Dwór (Gutshaus)
 
-Stał w parku z krętymi ścieżkami. W 2010 roku budynek był na sprzedaż i nie znalazł kupca. [49](https://igrek.amzp.pl/TK25_2268) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Stał w parku z krętymi ścieżkami. W 2010 roku budynek był na sprzedaż i nie znalazł kupca. [49](http://igrek.amzp.pl/TK25_2268) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Folwark (Gut)
 
-Długie budynki gospodarcze wokół podwórza. Skrót Brn. oznacza najpewniej gorzelnię. [49](https://igrek.amzp.pl/TK25_2268)
+Długie budynki gospodarcze wokół podwórza. Skrót Brn. oznacza najpewniej gorzelnię. [49](http://igrek.amzp.pl/TK25_2268)
 
 ### Staw (Teich)
 
-Mały staw przy skrzyżowaniu, na strumieniu płynącym przez wieś. [49](https://igrek.amzp.pl/TK25_2268)
+Mały staw przy skrzyżowaniu, na strumieniu płynącym przez wieś. [49](http://igrek.amzp.pl/TK25_2268)
 
 ### Kościół (Kirche)
 
@@ -457,19 +457,19 @@ W 1992 roku nagrobków już nie było. Zostały stare lipy, jesiony i klony, 
 
 ### Domy robotników (Arbeiterhäuser)
 
-Rząd jednakowych domków przy drodze do Zalesia. Kto w nich mieszkał, mapa nie mówi. Najpewniej robotnicy z majątku. [49](https://igrek.amzp.pl/TK25_2268)
+Rząd jednakowych domków przy drodze do Zalesia. Kto w nich mieszkał, mapa nie mówi. Najpewniej robotnicy z majątku. [49](http://igrek.amzp.pl/TK25_2268)
 
 ### Stodoła (Scheune)
 
-Samotna stodoła w polu. Skrót Sch. nie oznacza tu szkoły. [49](https://igrek.amzp.pl/TK25_2268)
+Samotna stodoła w polu. Skrót Sch. nie oznacza tu szkoły. [49](http://igrek.amzp.pl/TK25_2268)
 
 ### Strumień z jeziora (Abfluss)
 
-Prosty jak kreska. Wygląda na wykopany albo pogłębiony, żeby odprowadzić wodę z dawnego jeziora. [49](https://igrek.amzp.pl/TK25_2268)
+Prosty jak kreska. Wygląda na wykopany albo pogłębiony, żeby odprowadzić wodę z dawnego jeziora. [49](http://igrek.amzp.pl/TK25_2268)
 
 ## Gotzkau im Kreis Schlochau
 
-Gockowo, bis 1945 Gotzkau, gehört heute zur Gemeinde Rzeczenica (Stegers). Am 29. November 1367 verlieh Hochmeister Winrich von Kniprode seinem „getruwen“ Pecze Grudencz 30 Hufen zu Gotzkow mit dem See Gotzkow. Weil der Acker dort „crank“ war, nahm er nur einen Scheffel Hafer von der Hufe. Der See ist verschwunden, an ihn erinnert der Name Seebruch. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [49](https://igrek.amzp.pl/TK25_2268)
+Gockowo, bis 1945 Gotzkau, gehört heute zur Gemeinde Rzeczenica (Stegers). Am 29. November 1367 verlieh Hochmeister Winrich von Kniprode seinem „getruwen“ Pecze Grudencz 30 Hufen zu Gotzkow mit dem See Gotzkow. Weil der Acker dort „crank“ war, nahm er nur einen Scheffel Hafer von der Hufe. Der See ist verschwunden, an ihn erinnert der Name Seebruch. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [49](http://igrek.amzp.pl/TK25_2268)
 
 1526 gehörte das halbe Dorf Thomas Becker, dessen Geschlecht sich später Beker-Gotzkowski nannte. 1785 wurde hier der preußische General Franz Theodor von Prondzynski geboren. Seine Tochter Ida brachte das Gut 1864 an die Familie von Münchow. [5](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0102.html) [13](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/124) [15](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) [46](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
 
@@ -627,7 +627,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 48. [Die Hofglockengiesserei Franz Schilling Söhne, Apolda, 1927](https://archive.org/details/diehofglockengie0000schi) · DE  
    Wykaz dzwonów: Gotzkau, Grenzmark. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Messtischblatt 1:25 000, ark. 2268 Stegers, wyd. 1934, uzup. 1935](https://igrek.amzp.pl/TK25_2268) · MAPA  
+49. [Messtischblatt 1:25 000, ark. 2268 Stegers, wyd. 1934, uzup. 1935](http://igrek.amzp.pl/TK25_2268) · MAPA  
    Gotzkau: dwór z parkiem, zabudowania folwarku, kościół, cmentarz, rząd jednakowych zagród przy drodze na wschód. — Odczyt ze skanu · XII 2026
 
 50. [Heimatkreis Schlochau: gminy okręgu Stegers](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
