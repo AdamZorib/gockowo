@@ -120,6 +120,8 @@ Gazeta z Palatynatu, z drugiego końca Niemiec, szuka siodlarza Biebera. Gdy j
 
 7 października 1864 roku córka generała Ida wyszła w Gockowie za rotmistrza Ernsta von Münchowa. Później majątek należał do Münchowów. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) W grudniu 1867 roku mieszkało w nim 136 osób, a cztery lata później 154, w 11 domach. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) Dzieci chodziły do szkoły w Łoży, a po listy jeździło się do Rzeczenicy. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
 
+Sąsiednie Zalesie, czyli Richenwalde, należało do rodziny von Wedelstädt. Albert Ferdinand von Wedelstädt urodził się tam w 1809 roku, uczył się w gimnazjum w Szczecinku i przejął majątek. Umarł w [Człuchowie](https://adamzorib.github.io/czluchow/) 7 maja 1865 roku. W 1907 roku szkoła napisała o nim, że majątek był w rodzinie od sześciuset lat. [70](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) Dowodu nie podała i my go nie znamy.
+
 ## 1871–1918 · Czternaście krów i nowe organy
 
 ### Mała wioska, duży urząd
@@ -220,7 +222,7 @@ W lipcu 1971 roku Katarzyna Podstawska, oborowa z Gockowa, pojechała do Belw
 
 ### „Pomóżcie odzyskać mój skarb”
 
-Wiosną 1985 roku do redakcji „Głosu Pomorza” przyszedł list z Gockowa. Dwa lata wcześniej mechanik z [Człuchowa](https://adamzorib.github.io/czluchow/) naprawił jednemu z mieszkańców telewizor i przy okazji zabrał do warsztatu radio. Awaria była drobna, „skala zachodziła jedna na drugą”. Pokwitowanie miało być następnego dnia. Radia nie było ani wtedy, ani przez dwa lata. W końcu mechanik oświadczył, że nie pamięta żadnego radia, i zażądał pokwitowania. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
+Wiosną 1985 roku do redakcji „Głosu Pomorza” przyszedł list z Gockowa. Dwa lata wcześniej mechanik z Człuchowa naprawił jednemu z mieszkańców telewizor i przy okazji zabrał do warsztatu radio. Awaria była drobna, „skala zachodziła jedna na drugą”. Pokwitowanie miało być następnego dnia. Radia nie było ani wtedy, ani przez dwa lata. W końcu mechanik oświadczył, że nie pamięta żadnego radia, i zażądał pokwitowania. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
 
 „Nie mogę sobie tego darować”, pisał właściciel. To radio dostał kiedyś jako nagrodę od tej samej gazety, za pierwsze miejsce w konkursie. Dlatego właśnie do niej napisał. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) Czy radio wróciło, nie wiemy.
 
@@ -693,6 +695,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+70. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) · DE  
+   S. 11: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
