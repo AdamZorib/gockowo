@@ -190,9 +190,15 @@ W 1902 roku kościół dostał nowe organy z warsztatu Grüneberga ze Szczeci
 
 Lista nowych organów firmy Grüneberg ze Szczecina. Gotzkau stoi między kościołami z Pomorza i Meklemburgii. [40](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=553)
 
+### Pożar w domu Bauchmannów
+
+Na początku marca 1907 roku w majątku spłonął dom, w którym mieszkał robotnik Friedrich Bauchmann z rodziną. Jego dziecko zmarło od oparzeń. Żona próbowała je ratować i sama ciężko się poparzyła. Gazeta pisała, że może nie przeżyć. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) Co było dalej, nie wiemy.
+
 ### Trzydzieści marek za życie dziecka
 
 W czerwcu 1907 roku urzędowa gazeta podała, że robotnik Albert Rohde z Gockowa dostał 30 marek nagrody. Uratował roczne dziecko przed spaleniem. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599318) Tylko tyle. Ani imienia dziecka, ani tego, co się paliło.
+
+Czy chodziło o marcowy pożar u Bauchmannów, nie wiemy.
 
 ### Pierwsza wojna
 
@@ -317,6 +323,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 V 1900** — Wyrok Sądu Rzeszy. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
 **1902** — Nowe organy z warsztatu Grüneberga. [39](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=549)
+
+**III 1907** — Pożar domu robotnika w majątku. Ginie dziecko. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1)
 
 **VI 1907** — Nagroda dla Alberta Rohdego. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599318)
 
@@ -729,6 +737,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [„Neue Militärische Blätter”, t. 46, 1895, s. 259](https://archive.org/details/neuemilitrische10unkngoog/page/n272) · DE  
    Wzorcowy plan ćwiczeń wojskowych między obozem w Czarnem a Gockowem. — Odczyt ze skanu · XII 2026
+
+74. [Thorner Zeitung, 9 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) · DE  
+   Wiadomość o pożarze domu robotnika w majątku Gotzkow. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
