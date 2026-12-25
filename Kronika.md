@@ -208,7 +208,7 @@ W urzędzie w Gockowie zapisano śmierć żołnierzy z okolicy. Theodor Pijoc
 
 ### Gockowo znika z listy
 
-17 października 1928 roku połączono majątki Gotzkau i Richenwalde, czyli dzisiejsze Zalesie. Powstała jedna gmina Richenwalde. [23](https://www.territorial.de/pommern/schlocha/loosen.htm) Miała 213 mieszkańców i ani jednego własnego gospodarstwa chłopskiego. Cała ziemia, ponad 1700 hektarów, należała do Münchowów. [52](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
+17 października 1928 roku połączono majątki Gotzkau i Richenwalde, czyli dzisiejsze Zalesie. Powstała jedna gmina Richenwalde. [23](https://www.territorial.de/pommern/schlocha/loosen.htm) Przed 1945 rokiem miała 213 mieszkańców i ani jednego własnego gospodarstwa chłopskiego. Cała ziemia, ponad 1700 hektarów, należała do Münchowów. [52](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
 
 ### Osada z mapy
 
