@@ -8,7 +8,7 @@ Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do
 
 ### Kopce w lesie
 
-Już w dziewiętnastym wieku miłośnik starożytności major Kasiski zauważył w okolicy kopce grobowe sprzed wielu stuleci. Na mapie z 1881 roku zaznaczył je trójkątami między Gockowem, Zalesiem i [Grodziskiem](https://adamzorib.github.io/grodzisko/). [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=143) [2](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) Które leżały na ziemi Gockowa, z mapy nie widać.
+Już w dziewiętnastym wieku miłośnik starożytności major Kasiski zauważył w okolicy kopce grobowe sprzed wielu stuleci. Na mapie z 1881 roku zaznaczył je trójkątami między Gockowem, Zalesiem i Grodziskiem. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=143) [2](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) Które leżały na ziemi Gockowa, z mapy nie widać.
 
 ![Trójkąty na mapie Kasiskiego](assets/kurhany1881.webp)
 
@@ -274,6 +274,12 @@ Theodor Pijoch, znany z tutejszego urzędu, jest na liście z września 1918 
 
 ## 1918–1945 · Wieś bez ani jednego chłopa
 
+### Fałszywy papier z Gockowa
+
+W lutym 1925 roku policja w Hamburgu ostrzegała przed oszustem. Podawał się za szlachcica. Chodził do przewodniczących Stahlhelmu, nacjonalistycznego związku byłych żołnierzy, i wyciągał od nich pieniądze. Oszukiwał też na przekazach pocztowych. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BUMTTQATECKIDKCZRNWT7K3IO6JGZPAY?issuepage=9)
+
+Miał przy sobie podrobione zaświadczenie. Wystawił je rzekomo zarząd majątku „Gutzkau” koło [Łoży](https://adamzorib.github.io/loza/), czyli najpewniej Gockowo. Drugi papier zrobił sobie sam. Była to legitymacja grupy Stahlhelmu z [Zalesia](https://adamzorib.github.io/grodzisko/). [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BUMTTQATECKIDKCZRNWT7K3IO6JGZPAY?issuepage=9) Czy kiedykolwiek tu był i czy taka grupa istniała, nie wiemy.
+
 ### Gockowo znika z listy
 
 17 października 1928 roku połączono majątki Gotzkau i Richenwalde, czyli dzisiejsze Zalesie. Powstała jedna gmina Richenwalde. [23](https://www.territorial.de/pommern/schlocha/loosen.htm) Przed 1945 rokiem miała 213 mieszkańców i ani jednego własnego gospodarstwa chłopskiego. Cała ziemia, ponad 1700 hektarów, należała do Münchowów. [52](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
@@ -429,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 7 nazwiskach słowo „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
 **1925** — Nowy dzwon z Apoldy. [50](https://archive.org/details/diehofglockengie0000schi)
+
+**II 1925** — Policja w Hamburgu ostrzega przed oszustem z podrobionym papierem z Gockowa. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BUMTTQATECKIDKCZRNWT7K3IO6JGZPAY?issuepage=9)
 
 **17 X 1928** — Połączenie z Zalesiem w gminę Richenwalde. [23](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -910,6 +918,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Deutsche Tageszeitung, 8 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) · DE  
    S. 7: proces w Chojnicach w sprawie rzeźni pod Człuchowem — Odczyt ze skanu · XII 2026
+
+96. [Hamburgischer Correspondent, 26 II 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BUMTTQATECKIDKCZRNWT7K3IO6JGZPAY?issuepage=9) · DE  
+   S. 9, „Mit gefälschten Ausweispapieren”: ostrzeżenie policji przed oszustem z podrobionymi papierami. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
