@@ -300,7 +300,7 @@ Kapusta, szpinak, jarmuż i osiem tysięcy cetnarów brukwi. Ogłoszenie mająt
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 34 wpisy z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 25 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 7 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [78](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause, Paul Arndt. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [78](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause, Paul Arndt. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [78](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Theodor Pijoch, znany z tutejszego urzędu, jest na liście z września 1918 roku. Przy nazwisku Ernst Lenz jest kłopot. W listopadzie 1917 roku podano, że nie żyje, a w 1918 i 1919 roku, że jest ranny. To pomyłka albo różni ludzie. [78](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
