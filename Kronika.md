@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Chora ziemia i jezioro na dodatek
 
-Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do Czarnego. Jest tu park, stary pałac i rząd domów. Do 1945 roku osada nazywała się Gotzkau i przez prawie sześć wieków należała do szlachty. [51](http://igrek.amzp.pl/TK25_2268) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do Czarnego. Jest tu park, stary pałac i rząd domów. Do 1945 roku osada nazywała się Gotzkau i przez prawie sześć wieków należała do szlachty. [51](http://igrek.amzp.pl/TK25_2268) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Kopce w lesie
 
@@ -26,7 +26,7 @@ Przywilej w wydaniu Paula Panskego z 1921 roku. W połowie tekstu słowa „
 
 ### Rzeka z lodowca
 
-Dlaczego ziemia w Gockowie była „chora”? Może przez lodowiec. W 1933 roku geograf Horst-Gotthard Ost opisał, jak pod koniec epoki lodowej płynęła tędy woda z topniejącego lodu. Szła z północy i z północnego wschodu i niosła piasek. Koło Gockowa trafiła na wyższy teren. Nie dała rady go zasypać, więc podcięła mu brzeg. Została po niej stroma krawędź, wysoka na piętnaście do dwudziestu metrów. [72](https://archive.org/details/IA41544325_0137/page/n17)
+Dlaczego ziemia w Gockowie była „chora”? Może przez lodowiec. W 1933 roku geograf Horst-Gotthard Ost opisał, jak pod koniec epoki lodowej płynęła tędy woda z topniejącego lodu. Szła z północy i z północnego wschodu i niosła piasek. Koło Gockowa trafiła na wyższy teren. Nie dała rady go zasypać, więc podcięła mu brzeg. Została po niej stroma krawędź, wysoka na piętnaście do dwudziestu metrów. [74](https://archive.org/details/IA41544325_0137/page/n17)
 
 ### Gdzie jest to jezioro?
 
@@ -122,15 +122,15 @@ Gazeta z Palatynatu, z drugiego końca Niemiec, szuka siodlarza Biebera. Gdy j
 
 ### Córka generała
 
-7 października 1864 roku córka generała Ida wyszła w Gockowie za rotmistrza Ernsta von Münchowa. Później majątek należał do Münchowów. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) W grudniu 1867 roku mieszkało w nim 136 osób, a cztery lata później 154, w 11 domach. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) Dzieci chodziły do szkoły w Łoży, a po listy jeździło się do Rzeczenicy. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+7 października 1864 roku córka generała Ida wyszła w Gockowie za rotmistrza Ernsta von Münchowa. Później majątek należał do Münchowów. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) W grudniu 1867 roku mieszkało w nim 136 osób, a cztery lata później 154, w 11 domach. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) Dzieci chodziły do szkoły w Łoży, a po listy jeździło się do Rzeczenicy. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
 
-Sąsiednie Zalesie, czyli Richenwalde, należało do rodziny von Wedelstädt. Albert Ferdinand von Wedelstädt urodził się tam w 1809 roku, uczył się w gimnazjum w Szczecinku i przejął majątek. Umarł w [Człuchowie](https://adamzorib.github.io/czluchow/) 7 maja 1865 roku. W 1907 roku szkoła napisała o nim, że majątek był w rodzinie od sześciuset lat. [70](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) Dowodu nie podała i my go nie znamy.
+Sąsiednie Zalesie, czyli Richenwalde, należało do rodziny von Wedelstädt. Albert Ferdinand von Wedelstädt urodził się tam w 1809 roku, uczył się w gimnazjum w Szczecinku i przejął majątek. Umarł w [Człuchowie](https://adamzorib.github.io/czluchow/) 7 maja 1865 roku. W 1907 roku szkoła napisała o nim, że majątek był w rodzinie od sześciuset lat. [72](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) Dowodu nie podała i my go nie znamy.
 
 ### Podpis rotmistrza
 
-Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. „E. v. Münchow” z Gockowa, rotmistrz w stanie spoczynku, zapisał się na tysiąc talarów. [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) To najpewniej Ernst, mąż Idy. Na tyle samo zapisał się D. Rieck z [Łoży](https://adamzorib.github.io/loza/). [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. „E. v. Münchow” z Gockowa, rotmistrz w stanie spoczynku, zapisał się na tysiąc talarów. [84](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) To najpewniej Ernst, mąż Idy. Na tyle samo zapisał się D. Rieck z [Łoży](https://adamzorib.github.io/loza/). [84](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
-Czy Münchow zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Kolej powstała. W 1899 roku na stację w Domisławiu miały przyjechać krowy dla dworu. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
+Czy Münchow zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [84](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Kolej powstała. W 1899 roku na stację w Domisławiu miały przyjechać krowy dla dworu. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
 ## 1871–1918 · Czternaście krów i nowe organy
 
@@ -164,21 +164,21 @@ W 1892 roku zarządca z Gockowa, porucznik Loeschke, poszedł na swoje. Kupi�
 
 ### Łagodna jak baranek
 
-W marcu 1894 roku zarządca Treichel ogłosił w gazecie, że majątek w Gockowie sprzedaje dwie klacze pod siodło. Obie miały po sześć lat. Kara, z Prus Wschodnich, była „lammfromm”, łagodna jak baranek. Nadawała się dla oficera piechoty, starszego pana albo damy. Kosztowała 910 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+W marcu 1894 roku zarządca Treichel ogłosił w gazecie, że majątek w Gockowie sprzedaje dwie klacze pod siodło. Obie miały po sześć lat. Kara, z Prus Wschodnich, była „lammfromm”, łagodna jak baranek. Nadawała się dla oficera piechoty, starszego pana albo damy. Kosztowała 910 marek. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
 
-Gniada była elegancka i szybka. Była już na ćwiczeniach pod oficerem kawalerii. Miała jednak wadę i ogłoszenie o niej mówi: „etwas Krippensetzer”. Tak nazywano konie, które opierają zęby o żłób i łykają powietrze. Dlatego kosztowała tylko 605 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+Gniada była elegancka i szybka. Była już na ćwiczeniach pod oficerem kawalerii. Miała jednak wadę i ogłoszenie o niej mówi: „etwas Krippensetzer”. Tak nazywano konie, które opierają zęby o żłób i łykają powietrze. Dlatego kosztowała tylko 605 marek. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
 
 ![„2 Reitpferde”](assets/u_konie1894.webp)
 
-Po polsku: dwa konie pod siodło. „Dom. Gotzkow bei Stegers” to majątek w Gockowie koło Rzeczenicy. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+Po polsku: dwa konie pod siodło. „Dom. Gotzkow bei Stegers” to majątek w Gockowie koło Rzeczenicy. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
 
 ### Wojna na niby
 
-W 1895 roku pismo dla oficerów wydrukowało wzorcowy plan ćwiczeń koło obozu w Czarnem. Kapitan B. ma stać „na skrzyżowaniu dróg w Gockowie” dziesięć po ósmej rano. To tajne. Jego przeciwnik, kapitan A., rusza z obozu i dostaje kartkę z uwagami. Dwie pierwsze brzmią: „Nieprzyjaciel nosi opaski na hełmach. W żadnym razie nie wolno niszczyć pól”. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
+W 1895 roku pismo dla oficerów wydrukowało wzorcowy plan ćwiczeń koło obozu w Czarnem. Kapitan B. ma stać „na skrzyżowaniu dróg w Gockowie” dziesięć po ósmej rano. To tajne. Jego przeciwnik, kapitan A., rusza z obozu i dostaje kartkę z uwagami. Dwie pierwsze brzmią: „Nieprzyjaciel nosi opaski na hełmach. W żadnym razie nie wolno niszczyć pól”. [75](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
 
 ![Tajny rozkaz na niby](assets/u_manewry1895.webp)
 
-Plan ćwiczeń z pisma dla oficerów. W drugim wierszu: „am Wegeknoten in Gotzkau”, czyli na skrzyżowaniu dróg w Gockowie. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
+Plan ćwiczeń z pisma dla oficerów. W drugim wierszu: „am Wegeknoten in Gotzkau”, czyli na skrzyżowaniu dróg w Gockowie. [75](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
 
 Czy tę wojnę na niby naprawdę rozegrano, nie wiemy.
 
@@ -200,13 +200,13 @@ Początek orzeczenia numer 125. W trzecim akapicie jest Gotzkau i czternaście
 
 ### Nie dotykać
 
-Na 3 i 5 lipca 1900 roku dwa pułki artylerii zapowiedziały strzelanie ostrymi pociskami. Teren wyznaczały między innymi Gockowo, Zalesie, Olszanowo, Łoża i Wyczechy. Od siódmej do dziesiątej rano teren miał być zamknięty. Przejścia mieli pilnować wartownicy. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+Na 3 i 5 lipca 1900 roku dwa pułki artylerii zapowiedziały strzelanie ostrymi pociskami. Teren wyznaczały między innymi Gockowo, Zalesie, Olszanowo, Łoża i Wyczechy. Od siódmej do dziesiątej rano teren miał być zamknięty. Przejścia mieli pilnować wartownicy. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 ![„Schießen mit scharfer Munition”](assets/u_strzelanie1900.webp)
 
-Po polsku: strzelanie ostrą amunicją. Ogłoszenie dwóch pułków z 29 czerwca, wśród miejscowości jest Gotzkau. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+Po polsku: strzelanie ostrą amunicją. Ogłoszenie dwóch pułków z 29 czerwca, wśród miejscowości jest Gotzkau. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
-Wojsko ostrzegało też przed pociskami, które nie wybuchły. Kto taki znajdzie, ma go nie ruszać i od razu dać znać pułkom. Mógł wybuchnąć „już przy lekkim dotknięciu”. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+Wojsko ostrzegało też przed pociskami, które nie wybuchły. Kto taki znajdzie, ma go nie ruszać i od razu dać znać pułkom. Mógł wybuchnąć „już przy lekkim dotknięciu”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 ### Organy ze Szczecina
 
@@ -218,7 +218,7 @@ Lista nowych organów firmy Grüneberg ze Szczecina. Gotzkau stoi między kości
 
 ### Pożar w domu Bauchmannów
 
-Na początku marca 1907 roku w majątku spłonął dom, w którym mieszkał robotnik Friedrich Bauchmann z rodziną. Jego dziecko zmarło od oparzeń. Żona próbowała je ratować i sama ciężko się poparzyła. Gazeta pisała, że może nie przeżyć. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) Co było dalej, nie wiemy.
+Na początku marca 1907 roku w majątku spłonął dom, w którym mieszkał robotnik Friedrich Bauchmann z rodziną. Jego dziecko zmarło od oparzeń. Żona próbowała je ratować i sama ciężko się poparzyła. Gazeta pisała, że może nie przeżyć. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) Co było dalej, nie wiemy.
 
 ### Trzydzieści marek za życie dziecka
 
@@ -228,19 +228,19 @@ Czy chodziło o marcowy pożar u Bauchmannów, nie wiemy.
 
 ### Odznaka dla robotnika
 
-W styczniu 1910 roku gazeta z Torunia wydrukowała długą listę odznaczonych. Wilhelm Rohde, robotnik z majątku w Gockowie, dostał Powszechną Odznakę Honorową, po niemiecku „Allgemeines Ehrenzeichen”. Obok niego są na liście drwal, przewoźnik, kościelny i starszy listonosz. [79](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) Czy Wilhelm był krewnym Alberta Rohdego, nie wiemy.
+W styczniu 1910 roku gazeta z Torunia wydrukowała długą listę odznaczonych. Wilhelm Rohde, robotnik z majątku w Gockowie, dostał Powszechną Odznakę Honorową, po niemiecku „Allgemeines Ehrenzeichen”. Obok niego są na liście drwal, przewoźnik, kościelny i starszy listonosz. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) Czy Wilhelm był krewnym Alberta Rohdego, nie wiemy.
 
-Tę samą odznakę dostał w 1896 roku Nitz, „Hofmeister” w Gockowie. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) Tak nazywano człowieka, który pilnował pracy na folwarku.
+Tę samą odznakę dostał w 1896 roku Nitz, „Hofmeister” w Gockowie. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) Tak nazywano człowieka, który pilnował pracy na folwarku.
 
 ### Pieniądze na szosę
 
-W grudniu 1911 roku wydział prowincjonalny, czyli zarząd prowincji, przyznał powiatowi człuchowskiemu 18 292 marki. Szosę z Gockowa przez [Wyczechy](https://adamzorib.github.io/wyczechy/) i [Domisław](https://adamzorib.github.io/domislaw/) chciano przedłużyć do [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). [80](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6) Pieniądze były więc najpewniej na nowy odcinek za Domisławiem. Szosa z Gockowa do Domisławia już wtedy istniała albo właśnie ją budowano. Kiedy nowy odcinek był gotowy, nie wiemy.
+W grudniu 1911 roku wydział prowincjonalny, czyli zarząd prowincji, przyznał powiatowi człuchowskiemu 18 292 marki. Szosę z Gockowa przez [Wyczechy](https://adamzorib.github.io/wyczechy/) i [Domisław](https://adamzorib.github.io/domislaw/) chciano przedłużyć do [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6) Pieniądze były więc najpewniej na nowy odcinek za Domisławiem. Szosa z Gockowa do Domisławia już wtedy istniała albo właśnie ją budowano. Kiedy nowy odcinek był gotowy, nie wiemy.
 
 ### Deszcz na manewrach
 
-We wtorek 10 września 1912 roku koło Rzeczenicy zaczęły się wielkie ćwiczenia. Z samego Czarnego wyszło około pięciu tysięcy żołnierzy. Przyjechał też następca tronu. Przed południem zaczęło padać i padało już cały dzień. Około drugiej skończono ćwiczenia na ten dzień. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
+We wtorek 10 września 1912 roku koło Rzeczenicy zaczęły się wielkie ćwiczenia. Z samego Czarnego wyszło około pięciu tysięcy żołnierzy. Przyjechał też następca tronu. Przed południem zaczęło padać i padało już cały dzień. Około drugiej skończono ćwiczenia na ten dzień. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
 
-Większość żołnierzy nocowała w okolicznych wsiach i na poligonie. Na liście wsi są Gockowo i Zalesie. Gazeta nazwała te noclegi „Notquartiere”, czyli kwatery prowizoryczne. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) Ilu ludzi spało w Gockowie, nie napisała.
+Większość żołnierzy nocowała w okolicznych wsiach i na poligonie. Na liście wsi są Gockowo i Zalesie. Gazeta nazwała te noclegi „Notquartiere”, czyli kwatery prowizoryczne. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) Ilu ludzi spało w Gockowie, nie napisała.
 
 ### Pierwsza wojna
 
@@ -248,11 +248,11 @@ W urzędzie w Gockowie zapisano śmierć żołnierzy z okolicy. Theodor Pijoc
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 34 wpisy z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 25 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 7 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 34 wpisy z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 25 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 7 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause, Paul Arndt. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [75](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause, Paul Arndt. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [77](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Theodor Pijoch, znany z tutejszego urzędu, jest na liście z września 1918 roku. Przy nazwisku Ernst Lenz jest kłopot. W listopadzie 1917 roku podano, że nie żyje, a w 1918 i 1919 roku, że jest ranny. To pomyłka albo różni ludzie. [75](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Theodor Pijoch, znany z tutejszego urzędu, jest na liście z września 1918 roku. Przy nazwisku Ernst Lenz jest kłopot. W listopadzie 1917 roku podano, że nie żyje, a w 1918 i 1919 roku, że jest ranny. To pomyłka albo różni ludzie. [77](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Wieś bez ani jednego chłopa
 
@@ -270,57 +270,65 @@ W 1942 roku w książce telefonicznej jest jeden numer z Gockowa: zarząd d�
 
 ### Samolot bez paliwa
 
-19 maja 1944 roku na trawie w Gotzkau wylądował wojskowy samolot. Skończyło mu się paliwo. Był to Fw 189, niemiecki samolot zwiadowczy z dwoma kadłubami, ale należał do Węgrów, wtedy sojuszników Niemiec. Z góry był jasnoszary, od spodu jasnoniebieski. [71](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48)
+19 maja 1944 roku na trawie w Gotzkau wylądował wojskowy samolot. Skończyło mu się paliwo. Był to Fw 189, niemiecki samolot zwiadowczy z dwoma kadłubami, ale należał do Węgrów, wtedy sojuszników Niemiec. Z góry był jasnoszary, od spodu jasnoniebieski. [73](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48)
 
-Zbiegli się ludzie i ktoś zrobił zdjęcie. Pod skrzydłem stoi dwoje małych dzieci. Ktoś dorosły pochyla się za nimi. Dalej, przy kole i śmigle, stoi jeszcze kilka osób. [71](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48) Książka, w której wydrukowano zdjęcie, podaje tylko nazwę Gotzkau. Najpewniej to nasze Gockowo, bo drugiego nie znaleźliśmy. Dokąd leciał samolot, nie wiemy.
+Zbiegli się ludzie i ktoś zrobił zdjęcie. Pod skrzydłem stoi dwoje małych dzieci. Ktoś dorosły pochyla się za nimi. Dalej, przy kole i śmigle, stoi jeszcze kilka osób. [73](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48) Książka, w której wydrukowano zdjęcie, podaje tylko nazwę Gotzkau. Najpewniej to nasze Gockowo, bo drugiego nie znaleźliśmy. Dokąd leciał samolot, nie wiemy.
 
 ## Od 1945 · Minister, oborowa i pałac, którego nikt nie chciał
 
 ### Gockowy
 
-Po wojnie urzędnicy zapisali wieś jako Gockowy. [54](https://jbc.bj.uj.edu.pl/) W dawnym majątku powstał PGR, czyli państwowe gospodarstwo rolne. W pałacu były biura i mieszkania, a raz w miesiącu odprawiano tam mszę. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) W 1952 roku odprawiano w kościele ewangelickie nabożeństwa, pierwsze po wojnie legalne w powiecie człuchowskim. W 1958 roku urzędnik zapisał, że budynek jest nieużytkowany, a klucz trzyma PGR. W 1970 roku skreślono go z rejestru zabytków. Dziś kościoła już nie ma. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html)
+Po wojnie urzędnicy zapisali wieś jako Gockowy. [54](https://jbc.bj.uj.edu.pl/) W dawnym majątku powstał PGR, czyli państwowe gospodarstwo rolne. W pałacu były biura i mieszkania, a raz w miesiącu odprawiano tam mszę. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) W 1952 roku odprawiano w kościele ewangelickie nabożeństwa, pierwsze po wojnie legalne w powiecie człuchowskim. W 1958 roku urzędnik zapisał, że budynek jest nieużytkowany, a klucz trzyma PGR. W 1970 roku skreślono go z rejestru zabytków. Dziś kościoła już nie ma. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) We wrześniu 1964 roku urzędnik zapisał jeszcze: „stan dość dobry”. Atlas ewangelickiego Pomorza podaje, że kościół rozebrano około 1970 roku decyzją władz. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) Według innego tekstu stało się to już w latach sześćdziesiątych. [86](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=410:gockowo-generalska-rezydencja&catid=28&Itemid=292&lang=pl)
+
+31 grudnia 1971 roku Gockowo zmieniło urząd. Do tej pory należało do gromady w [Wyczechach](https://adamzorib.github.io/wyczechy/), odtąd do gromady w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Razem z nim przeszły Gockówko i Zalesie. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 ### Zgubiona pieczątka
 
-W sierpniu 1966 roku rada zakładowa ogłosiła w gazecie, że zgubiła okrągłą pieczątkę. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202) Bez pieczątki nie dało się wtedy załatwić niczego.
+W sierpniu 1966 roku rada zakładowa ogłosiła w gazecie, że zgubiła okrągłą pieczątkę. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202) Bez pieczątki nie dało się wtedy załatwić niczego.
 
 ### Żniwna niedziela
 
-18 sierpnia 1968 roku do Gockowa przyjechał minister rolnictwa Mieczysław Jagielski. Była niedziela, ale cała załoga pracowała przy zbożu. Gościa sfotografowano przed suszarnią. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68674) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675)
+18 sierpnia 1968 roku do Gockowa przyjechał minister rolnictwa Mieczysław Jagielski. Była niedziela, ale cała załoga pracowała przy zbożu. Gościa sfotografowano przed suszarnią. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68674) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675)
 
-Dyrektor Tadeusz Sroczyński opowiadał, że plony wzrosły w dwa lata dwukrotnie. Przyznał też, że poprzedni rok skończyli stratą ponad miliona złotych, bo nie uznano im sadzeniaków. Minister obejrzał pola i powiedział, że plony są „jeszcze niskie”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675) Uznał, że przy takim nawożeniu powinny być wyższe. Sześć wieków wcześniej wielki mistrz tłumaczył słabe zbiory chorą ziemią.
+Dyrektor Tadeusz Sroczyński opowiadał, że plony wzrosły w dwa lata dwukrotnie. Przyznał też, że poprzedni rok skończyli stratą ponad miliona złotych, bo nie uznano im sadzeniaków. Minister obejrzał pola i powiedział, że plony są „jeszcze niskie”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675) Uznał, że przy takim nawożeniu powinny być wyższe. Sześć wieków wcześniej wielki mistrz tłumaczył słabe zbiory chorą ziemią.
 
-Ale z czasem było się czym chwalić. W 1972 roku Gockowo znalazło się wśród czterech najlepszych w swojej grupie w wojewódzkim konkursie na porządek w gospodarstwach. W tym samym konkursie czternastu dyrektorów ukarano za rażące zaniedbania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) Rok później dwaj pracownicy z Gockowa byli wśród najlepszych kombajnistów ziemniaczanych w województwie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
+Ale z czasem było się czym chwalić. W 1972 roku Gockowo znalazło się wśród czterech najlepszych w swojej grupie w wojewódzkim konkursie na porządek w gospodarstwach. W tym samym konkursie czternastu dyrektorów ukarano za rażące zaniedbania. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) Rok później dwaj pracownicy z Gockowa byli wśród najlepszych kombajnistów ziemniaczanych w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
 
 ### Oborowa w Belwederze
 
-W lipcu 1971 roku Katarzyna Podstawska, oborowa z Gockowa, pojechała do Belwederu. Dostała Złoty Krzyż Zasługi. Gazeta pisała, że „wyróżnia się sumiennością i pracowitością”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063) Rok wcześniej PGR szukał dwóch osób do pracy w oborze, „najlepiej z jednej rodziny”. Zachęcał: „szkoła i sklep na miejscu”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70573)
+W lipcu 1971 roku Katarzyna Podstawska, oborowa z Gockowa, pojechała do Belwederu. Dostała Złoty Krzyż Zasługi. Gazeta pisała, że „wyróżnia się sumiennością i pracowitością”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063) Rok wcześniej PGR szukał dwóch osób do pracy w oborze, „najlepiej z jednej rodziny”. Zachęcał: „szkoła i sklep na miejscu”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70573)
 
 ### „Pomóżcie odzyskać mój skarb”
 
-Wiosną 1985 roku do redakcji „Głosu Pomorza” przyszedł list z Gockowa. Dwa lata wcześniej mechanik z Człuchowa naprawił jednemu z mieszkańców telewizor i przy okazji zabrał do warsztatu radio. Awaria była drobna, „skala zachodziła jedna na drugą”. Pokwitowanie miało być następnego dnia. Radia nie było ani wtedy, ani przez dwa lata. W końcu mechanik oświadczył, że nie pamięta żadnego radia, i zażądał pokwitowania. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
+Wiosną 1985 roku do redakcji „Głosu Pomorza” przyszedł list z Gockowa. Dwa lata wcześniej mechanik z Człuchowa naprawił jednemu z mieszkańców telewizor i przy okazji zabrał do warsztatu radio. Awaria była drobna, „skala zachodziła jedna na drugą”. Pokwitowanie miało być następnego dnia. Radia nie było ani wtedy, ani przez dwa lata. W końcu mechanik oświadczył, że nie pamięta żadnego radia, i zażądał pokwitowania. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
 
-„Nie mogę sobie tego darować”, pisał właściciel. To radio dostał kiedyś jako nagrodę od tej samej gazety, za pierwsze miejsce w konkursie. Dlatego właśnie do niej napisał. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) Czy radio wróciło, nie wiemy.
+„Nie mogę sobie tego darować”, pisał właściciel. To radio dostał kiedyś jako nagrodę od tej samej gazety, za pierwsze miejsce w konkursie. Dlatego właśnie do niej napisał. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) Czy radio wróciło, nie wiemy.
+
+### Punkt z książkami
+
+W lutym 1989 roku gazeta sprawdziła, skąd wsie gminy Rzeczenica biorą książki. Gockowo miało punkt biblioteczny. Opiekowała się nim gospodyni klubu albo świetlicy. W małych wsiach było do wyboru od 150 do 200 tomów. Wymieniano je co kwartał albo częściej. Dawniej wożono je furmankami i rowerami, teraz pomagało nadleśnictwo. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
 ### Po PGR-ze
 
-Kiedy PGR upadł, zostały mieszkania i mało pracy. W 2002 roku kandydat na wójta mówił o tutejszych dzieciach, że są takie, „które ani razu nie były nawet w Człuchowie”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) Do miasta jest stąd ponad dwadzieścia kilometrów. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Kiedy PGR upadł, zostały mieszkania i mało pracy. Zimą 2001 roku dzieci z Gockowa, [Breńska](https://adamzorib.github.io/brensk/) i Zalesia pojechały gminnym autobusem na bal karnawałowy do remizy w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Było ich prawie trzydzieścioro. Organizatorka mówiła, że większość nigdy wcześniej nie była na balu przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) W 2002 roku kandydat na wójta mówił o tutejszych dzieciach, że są takie, „które ani razu nie były nawet w Człuchowie”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) Do miasta jest stąd ponad dwadzieścia kilometrów. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Wiadro i wiader
 
-Na początku tego wieku ziemię w Gockowie zaczął uprawiać rolnik z Francji. Robił to ekologicznie. W 2006 roku opowiedział gazecie, że uczy się polskiego ze słownikiem i nawet to nie jest proste: „Usłyszę na przykład słowo wiader i nie wiem, że chodzi o odmienione słowo wiadro”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
+Na początku tego wieku ziemię w Gockowie zaczął uprawiać rolnik z Francji. Robił to ekologicznie. W 2006 roku opowiedział gazecie, że uczy się polskiego ze słownikiem i nawet to nie jest proste: „Usłyszę na przykład słowo wiader i nie wiem, że chodzi o odmienione słowo wiadro”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 ### Żurawie
 
-Wiosną 2005 roku fotograf przyrody z [Biernatki](https://adamzorib.github.io/biernatka/) powiedział gazecie, gdzie najłatwiej zobaczyć żurawie: „w rejonie Gockowa i Wyczech”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) Te ptaki lubią mokre łąki. Może więc to jezioro nie znikło do końca.
+Wiosną 2005 roku fotograf przyrody z [Biernatki](https://adamzorib.github.io/biernatka/) powiedział gazecie, gdzie najłatwiej zobaczyć żurawie: „w rejonie Gockowa i Wyczech”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) Te ptaki lubią mokre łąki. Może więc to jezioro nie znikło do końca.
 
 ### Pałac do wzięcia
 
-W 2010 roku Agencja Nieruchomości Rolnych próbowała sprzedać pałac z parkiem. Ma trzy kondygnacje i prawie dwa tysiące metrów kwadratowych. W pierwszym przetargu kosztował ponad milion złotych. Nie zgłosił się nikt. W drugim także. Ostatni mieszkańcy musieli się stamtąd wyprowadzić, bo budynek groził zawaleniem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+W 2010 roku Agencja Nieruchomości Rolnych próbowała sprzedać pałac z parkiem. Ma trzy kondygnacje i prawie dwa tysiące metrów kwadratowych. W pierwszym przetargu kosztował ponad milion złotych. Nie zgłosił się nikt. W drugim także. Ostatni mieszkańcy musieli się stamtąd wyprowadzić, bo budynek groził zawaleniem. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
-Sołtys tłumaczyła, dlaczego nie ma chętnych: „Gdyby tu blisko było jakieś jeziorko, być może ktoś ten pałac przerobiłby sobie na pensjonat”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Jeziorko było. Zapisano je w pierwszym zdaniu pierwszego dokumentu.
+Sołtys tłumaczyła, dlaczego nie ma chętnych: „Gdyby tu blisko było jakieś jeziorko, być może ktoś ten pałac przerobiłby sobie na pensjonat”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Jeziorko było. Zapisano je w pierwszym zdaniu pierwszego dokumentu.
 
-W Gockowie mieszkało wtedy 99 osób. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Co działo się z pałacem później, nie ustaliliśmy. Chętnie dopiszemy.
+W Gockowie mieszkało wtedy 99 osób. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+
+Pałac jest w rejestrze zabytków od 1987 roku. [87](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-rzeczenica/palac-gockowo) W 2022 roku jego powojenne losy opisali Andrzej Szutowicz i Grażyna Borysewicz. Według nich do września 1992 roku pałac należał do PGR-u w [Wyczechach](https://adamzorib.github.io/wyczechy/), a oprócz biur i mieszkań była w nim świetlica. Ostatni mieszkaniec miał się wyprowadzić w 2009 roku. Potem pałac stał pusty i przez dwanaście lat nikt nie przystąpił do przetargu. [86](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=410:gockowo-generalska-rezydencja&catid=28&Itemid=292&lang=pl) Internetowa baza pałaców opisuje jego stan jednym słowem: „niszczejący”. [87](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-rzeczenica/palac-gockowo) Czy ktoś go potem kupił, nie ustaliliśmy.
 
 ## Kalendarium
 
@@ -354,7 +362,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 X 1864** — Ślub Idy von Prondzynskiej z Ernstem von Münchowem. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
 
-**IV 1870** — Lista zapisów na udziały w kolei. Von Münchow stoi na niej z tysiącem talarów. [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
+**IV 1870** — Lista zapisów na udziały w kolei. Von Münchow stoi na niej z tysiącem talarów. [84](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
 **1 X 1874** — Rusza urząd stanu cywilnego. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -362,13 +370,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 VII 1890** — Śmierć rotmistrza von Münchowa. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
 
-**17 III 1894** — Zarządca Treichel ogłasza sprzedaż dwóch klaczy. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+**17 III 1894** — Zarządca Treichel ogłasza sprzedaż dwóch klaczy. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
 
 **1 XI 1894** — Gockowo trafia do nowej parafii w Rzeczenicy. [31](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
-**1895** — Plan ćwiczeń wojskowych z Gockowem. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
+**1895** — Plan ćwiczeń wojskowych z Gockowem. [75](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
 
-**II 1896** — Gazeta pisze o odznace dla Nitza z folwarku. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1)
+**II 1896** — Gazeta pisze o odznace dla Nitza z folwarku. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1)
 
 **X 1897** — Pod młockarnią ginie Friedrich Michalke. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
 
@@ -378,23 +386,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 V 1900** — Wyrok Sądu Rzeszy. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
-**3 i 5 VII 1900** — Zapowiedziane strzelanie ostrymi pociskami. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+**3 i 5 VII 1900** — Zapowiedziane strzelanie ostrymi pociskami. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 **1902** — Nowe organy z warsztatu Grüneberga. [39](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=549)
 
-**III 1907** — Pożar domu robotnika w majątku. Ginie dziecko. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1)
+**III 1907** — Pożar domu robotnika w majątku. Ginie dziecko. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1)
 
 **VI 1907** — Nagroda dla Alberta Rohdego. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599318)
 
-**I 1910** — Wilhelm Rohde, robotnik z majątku, na liście odznaczonych. [79](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6)
+**I 1910** — Wilhelm Rohde, robotnik z majątku, na liście odznaczonych. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6)
 
 **1 XII 1910** — Spis: 214 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-**XII 1911** — Prowincja przyznaje pieniądze na przedłużenie szosy do Krzemieniewa. [80](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6)
+**XII 1911** — Prowincja przyznaje pieniądze na przedłużenie szosy do Krzemieniewa. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6)
 
-**10 IX 1912** — Żołnierze z manewrów dostają kwatery we wsi. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
+**10 IX 1912** — Żołnierze z manewrów dostają kwatery we wsi. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
 
-**1914–1919** — Listy strat z wojny. Przy 7 nazwiskach słowo „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 7 nazwiskach słowo „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
 **1925** — Nowy dzwon z Apoldy. [50](https://archive.org/details/diehofglockengie0000schi)
 
@@ -404,19 +412,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 VIII 1958** — Urzędnik notuje, że kościół jest nieużytkowany. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html)
 
-**2 VIII 1966** — Zgubiona pieczątka rady zakładowej. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202)
+**2 VIII 1966** — Zgubiona pieczątka rady zakładowej. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202)
 
-**18 VIII 1968** — Minister Jagielski w PGR. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675)
+**18 VIII 1968** — Minister Jagielski w PGR. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675)
 
-**VII 1971** — Złoty Krzyż Zasługi dla Katarzyny Podstawskiej. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063)
+**VII 1971** — Złoty Krzyż Zasługi dla Katarzyny Podstawskiej. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063)
 
-**XII 1972** — Pochwała w wojewódzkim konkursie na porządek. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526)
+**31 XII 1971** — Gockowo przechodzi z gromady Wyczechy do Rzeczenicy. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
-**1985** — List do gazety o zaginionym radiu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
+**XII 1972** — Pochwała w wojewódzkim konkursie na porządek. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526)
 
-**1 IV 2005** — Gazeta pisze o żurawiach. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+**1985** — List do gazety o zaginionym radiu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
 
-**7 V 2010** — Pałac po dwóch nieudanych przetargach. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+**1 VII 1987** — Pałac trafia do rejestru zabytków. [87](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-rzeczenica/palac-gockowo)
+
+**II 1989** — We wsi działa punkt biblioteczny. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
+
+**II 2001** — Dzieci jadą na bal przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+**1 IV 2005** — Gazeta pisze o żurawiach. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+
+**7 V 2010** — Pałac po dwóch nieudanych przetargach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ## Liczby, nazwy, osoby
 
@@ -429,15 +445,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1772 | 81 | Trzej dziedzice, chłop, karczmarz, tkacz i owczarz z rodzinami. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) |
 | 1818 | 88 | 19 domostw. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) |
 | przed 1867 | 122 | 11 domów. Druk z 1868 roku. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
-| 1867 | 136 | Spis powszechny. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1871 | 154 | 11 domów. 147 ewangelików, 6 katolików. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1867 | 136 | Spis powszechny. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1871 | 154 | 11 domów. 147 ewangelików, 6 katolików. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
 | 1885 | 145 | 61 mężczyzn i 84 kobiety, 11 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
 | 1895 | 150 | 13 domów. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
 | 1905 | 176 | 11 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 214 | 13 domów. Najwięcej w znanych nam źródłach. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 2002 | 207 | Spis powszechny. [68](https://www.polskawliczbach.pl/osada_Gockowo) |
-| 2010 | 99 | Osoby zameldowane w Gockowie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) |
-| 2021 | 179 | Spis powszechny. [68](https://www.polskawliczbach.pl/osada_Gockowo) |
+| 2002 | 207 | Spis powszechny. [70](https://www.polskawliczbach.pl/osada_Gockowo) |
+| 2010 | 99 | Osoby zameldowane w Gockowie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) |
+| 2021 | 179 | Spis powszechny. [70](https://www.polskawliczbach.pl/osada_Gockowo) |
+| 2025 | 78 | Dane gminy z 31 grudnia. Dlaczego spis z 2021 roku podaje więcej, nie wiemy. [88](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=8) |
 
 ### Imiona i nazwiska
 
@@ -485,7 +502,7 @@ W niemieckich wykazach szukaj zestawu *Gotzkau, Kreis Schlochau*, czasem zapisa
 
 Od 1874 roku urząd stanu cywilnego nosił nazwę Gotzkau. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Ewangelickie księgi z Gockowa zaczynały się w 1774 roku. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808) Wieś należała kolejno do Sierpowa, od 1827 roku do Olszanowa, a od 1894 roku do Rzeczenicy. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) [31](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) Nieliczni katolicy podlegali parafii w Nadziejewie. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [71](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -505,7 +522,7 @@ Osuszone łąki z jednym stawem. Najpewniej tu było jezioro z przywileju. [51
 
 ### Breńsk (Brenzig)
 
-Wieś przy drodze do Czarnego, siedziba wspólnego sołectwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Ma [własną kronikę](https://adamzorib.github.io/brensk/).
+Wieś przy drodze do Czarnego, siedziba wspólnego sołectwa. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Ma [własną kronikę](https://adamzorib.github.io/brensk/).
 
 ### Zalesie (Richenwalde)
 
@@ -539,7 +556,7 @@ Mapa pokazuje Gotzkau w 1935 roku. Zaczynamy przy dworze, a kończymy nad str
 
 ### Dwór (Gutshaus)
 
-Stał w parku z krętymi ścieżkami. W 2010 roku budynek był na sprzedaż i nie znalazł kupca. [51](http://igrek.amzp.pl/TK25_2268) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Stał w parku z krętymi ścieżkami. W 2010 roku budynek był na sprzedaż i nie znalazł kupca. [51](http://igrek.amzp.pl/TK25_2268) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Folwark (Gut)
 
@@ -577,7 +594,7 @@ Gockowo, bis 1945 Gotzkau, gehört heute zur Gemeinde Rzeczenica (Stegers). Am 2
 
 In der Nacht des 17. Mai 1845 brannte das Gutsgehöft, verdächtig waren der Sattlergeselle Bieber und der Einlieger Stark. Im Jahr 1900 entschied das Reichsgericht einen Streit um 14 in Gotzkau gekaufte Kühe. 1902 erhielt die Kirche eine Orgel von Grüneberg aus Stettin. [17](https://www.digitale-sammlungen.de/de/view/bsb10531132?page=271) [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628) [39](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=549)
 
-Einwohner: 145 im Jahr 1885, 214 im Jahr 1910. 1928 wurde Gotzkau mit Richenwalde vereinigt. Die Kirche steht nicht mehr, das Gutshaus stand 2010 leer. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [23](https://www.territorial.de/pommern/schlocha/loosen.htm) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Einwohner: 145 im Jahr 1885, 214 im Jahr 1910. 1928 wurde Gotzkau mit Richenwalde vereinigt. Die Kirche steht nicht mehr, das Gutshaus stand 2010 leer. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [23](https://www.territorial.de/pommern/schlocha/loosen.htm) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 Zur Familienforschung: Standesamt Gotzkau seit 1. Oktober 1874. Evangelische Kirchenbücher ab 1774, Pfarrei Breitenfelde, ab 1827 Elsenau, ab 1894 Stegers. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808) [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) [31](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
@@ -747,89 +764,107 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 54. [Szczeciński Dziennik Wojewódzki, nr 7, 28 IV 1947](https://jbc.bj.uj.edu.pl/) · PL  
    Nazwa „Gockowy” w spisie miejscowości. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Głos Koszaliński, nr 183 z 2 VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202) · PL  
+55. [Dziennik Urzędowy WRN w Koszalinie, nr 9 z 1971, poz. 81](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   Od 31 XII 1971 Gockowo, Gockówko i Zalesie w gromadzie Rzeczenica. — Sprawdzono ze źródłem · XII 2026
+
+56. [Głos Koszaliński, nr 183 z 2 VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202) · PL  
    Ogłoszenie: Rada Zakładowa przy PGR Gockowo zgubiła okrągłą pieczątkę. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Głos Koszaliński, nr 199 z 19 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68674) · PL  
+57. [Głos Koszaliński, nr 199 z 19 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68674) · PL  
    Minister rolnictwa Mieczysław Jagielski w PGR Gockowo. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Głos Koszaliński, nr 200 z 20 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675) · PL  
+58. [Głos Koszaliński, nr 200 z 20 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675) · PL  
    Relacja z niedzielnej wizyty ministra: 360 ha zbóż, suszarnia, plan zysku 230 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Koszaliński, nr 235 z 24 VIII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70573) · PL  
+59. [Głos Koszaliński, nr 235 z 24 VIII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70573) · PL  
    Ogłoszenie o pracę: „Szkoła i sklep na miejscu”. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Koszaliński, nr 203 z 22 VII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063) · PL  
+60. [Głos Koszaliński, nr 203 z 22 VII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063) · PL  
    Oborowa Katarzyna Podstawska odznaczona w Belwederze Złotym Krzyżem Zasługi. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Głos Koszaliński, 21 XII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) · PL  
+61. [Głos Koszaliński, 21 XII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) · PL  
    Konkurs na wygląd pegeerów: Gockowo wśród najlepszych. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Głos Koszaliński, nr 120 z 30 IV 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600) · PL  
+62. [Głos Koszaliński, nr 120 z 30 IV 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600) · PL  
    Wojciech Perdek i Ryszard Goliński z PGR Gockowo wśród najlepszych kombajnistów ziemniaczanych. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Głos Pomorza, 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) · PL  
+63. [Głos Pomorza, 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) · PL  
    List mieszkańca Gockowa: „Pomóżcie odzyskać mój skarb”. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Człuchowski, 8 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) · PL  
+64. [Głos Pomorza, nr 31 z 6–7 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909) · PL  
+   Punkty biblioteczne w gminie Rzeczenica, w tym w Gockowie. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Człuchowski, 8 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) · PL  
    Wypowiedź kandydata na wójta o dzieciach z Gockowa. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Dziennik Człuchowski, nr 13 z 1 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) · PL  
+66. [Dziennik Człuchowski, nr 13 z 1 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) · PL  
    Marek Patalas fotografuje żurawie: najwięcej ptaków koło Gockowa i Wyczech. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Dziennik Człuchowski, 3 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
+67. [Dziennik Człuchowski, 3 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
    Daniel Marey, rolnik z Francji, prowadzi w Gockowie uprawy ekologiczne. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Człuchowski, 7 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) · PL  
+68. [Dziennik Człuchowski, 7 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) · PL  
    S. 10–11: pałac w Gockowie na sprzedaż, rozmowa z sołtys Breńska, liczba mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
+69. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
    S. 488–489, nr 120 „Gotzkau”: 154 osoby, 11 domów, 64 urodzone na miejscu; w 1867 roku 136 osób. — Odczyt ze skanu · XII 2026
 
-68. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/osada_Gockowo) · PL  
+70. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/osada_Gockowo) · PL  
    Mieszkańcy w spisach powszechnych: 207 w 2002 roku i 179 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+71. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-70. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) · DE  
+72. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) · DE  
    S. 11: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
-71. [George Punka, Focke-Wulf Fw 189 in Action, Squadron/Signal Publications, Carrollton 1993, s. 48](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48) · EN  
+73. [George Punka, Focke-Wulf Fw 189 in Action, Squadron/Signal Publications, Carrollton 1993, s. 48](https://archive.org/details/squadron-signal-aircraft-in-action-1142-fw-189/page/n48) · EN  
    Zdjęcie i podpis: węgierski samolot Fw 189 wylądował w Gotzkau 19 maja 1944 roku, bo zabrakło mu paliwa. — Odczyt ze skanu · XII 2026
 
-72. [Horst-Gotthard Ost, Morphologische Studien im Drage- und Küddowgebiet, praca doktorska, Berlin 1933, s. 16–17](https://archive.org/details/IA41544325_0137/page/n17) · DE  
+74. [Horst-Gotthard Ost, Morphologische Studien im Drage- und Küddowgebiet, praca doktorska, Berlin 1933, s. 16–17](https://archive.org/details/IA41544325_0137/page/n17) · DE  
    Piaski z epoki lodowej i stroma krawędź terenu koło Gockowa. — Odczyt ze skanu · XII 2026
 
-73. [„Neue Militärische Blätter”, t. 46, 1895, s. 259](https://archive.org/details/neuemilitrische10unkngoog/page/n272) · DE  
+75. [„Neue Militärische Blätter”, t. 46, 1895, s. 259](https://archive.org/details/neuemilitrische10unkngoog/page/n272) · DE  
    Wzorcowy plan ćwiczeń wojskowych między obozem w Czarnem a Gockowem. — Odczyt ze skanu · XII 2026
 
-74. [Thorner Zeitung, 9 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) · DE  
+76. [Thorner Zeitung, 9 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) · DE  
    Wiadomość o pożarze domu robotnika w majątku Gotzkow. — Odczyt ze skanu · XII 2026
 
-75. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+77. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 34 wpisy z miejscem Gotzkau, Kreis Schlochau, 25 różnych nazwisk z imieniem, 7 ze słowem „tot”. Także z przekręconą nazwą, na przykład Gotzkow. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-76. [Der Gesellige (Grudziądz), nr 64, 17 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9) · DE  
+78. [Der Gesellige (Grudziądz), nr 64, 17 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9) · DE  
    Ogłoszenie zarządcy Treichla z Gotzkow: dwie klacze na sprzedaż — Odczyt ze skanu · XII 2026
 
-77. [Der Gesellige (Grudziądz), nr 31, 6 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) · DE  
+79. [Der Gesellige (Grudziądz), nr 31, 6 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) · DE  
    Allgemeines Ehrenzeichen dla Nitza, Hofmeistra w Gotzkau — Odczyt ze skanu · XII 2026
 
-78. [Der Gesellige (Grudziądz), nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
+80. [Der Gesellige (Grudziądz), nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
    Obwieszczenie 17. i 53. pułku artylerii polowej z 29 czerwca: strzelanie 3 i 5 lipca, ostrzeżenie przed niewybuchami — Odczyt ze skanu · XII 2026
 
-79. [„Die Presse”, Toruń, nr 15, I 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) · DE  
+81. [„Die Presse”, Toruń, nr 15, I 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) · DE  
    Lista odznaczonych: Wilhelm Rohde, robotnik w majątku Gotzkau, Allgemeines Ehrenzeichen — Odczyt ze skanu · XII 2026
 
-80. [„Die Presse”, Toruń, nr 301, 23 XII 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6) · DE  
+82. [„Die Presse”, Toruń, nr 301, 23 XII 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6) · DE  
    Posiedzenia wydziału prowincjonalnego 19 i 20 grudnia: 18 292 marki dla powiatu na przedłużenie szosy do Krummensee — Odczyt ze skanu · XII 2026
 
-81. [„Die Presse”, Toruń, nr 216, IX 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) · DE  
+83. [„Die Presse”, Toruń, nr 216, IX 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) · DE  
    „Vom Manöver des 17. Armeekorps”: przebieg ćwiczeń i lista wsi z kwaterami, wśród nich Gotzkau — Odczyt ze skanu · XII 2026
 
-82. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
+84. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
    S. 52, poz. 434: E. v. Münchow, Rittmeister a. D., Gotzkow, 1000 talarów. Obok Loosen (poz. 433) i Platzig (poz. 435). Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+85. [Dziennik Bałtycki, dodatek człuchowski, 2 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) · PL  
+   „Ich pierwszy bal”: zabawa karnawałowa w remizie w Rzeczenicy dla dzieci z Breńska, Gockowa i Zalesia. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [A. Szutowicz, G. Borysewicz, „Gockowo, generalska rezydencja”, strona Brzeźna Szlacheckiego, 3 XI 2022](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=410:gockowo-generalska-rezydencja&catid=28&Itemid=292&lang=pl) · PL  
+   Powojenne losy pałacu i kościoła. Pod tekstem jest spis źródeł, ale bez przypisów, więc nie wiadomo, skąd pochodzi która wiadomość. — Sprawdzono ze źródłem · XII 2026
+
+87. [Dwory i Pałace Polski, baza DIPP, hasło „Pałac w Gockowie”](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-rzeczenica/palac-gockowo) · PL  
+   Wpis do rejestru zabytków 1 VII 1987. Stan zachowania: niszczejący. — Sprawdzono ze źródłem · XII 2026
+
+88. [Raport o stanie Gminy Rzeczenica za 2025 rok, s. 7](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=8) · PL  
+   Gockowo: 78 mieszkańców na 31 XII 2025. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
