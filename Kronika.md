@@ -316,7 +316,7 @@ W sierpniu 1966 roku rada zakładowa ogłosiła w gazecie, że zgubiła okrą
 
 Dyrektor Tadeusz Sroczyński opowiadał, że plony wzrosły w dwa lata dwukrotnie. Przyznał też, że poprzedni rok skończyli stratą ponad miliona złotych, bo nie uznano im sadzeniaków. Minister obejrzał pola i powiedział, że plony są „jeszcze niskie”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68675) Uznał, że przy takim nawożeniu powinny być wyższe. Sześć wieków wcześniej wielki mistrz tłumaczył słabe zbiory chorą ziemią.
 
-Ale z czasem było się czym chwalić. W 1972 roku Gockowo znalazło się wśród czterech najlepszych w swojej grupie w wojewódzkim konkursie na porządek w gospodarstwach. W tym samym konkursie czternastu dyrektorów ukarano za rażące zaniedbania. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) Rok później dwaj pracownicy z Gockowa byli wśród najlepszych kombajnistów ziemniaczanych w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
+Ale z czasem było się czym chwalić. W 1972 roku Gockowo znalazło się wśród czterech najlepszych w swojej grupie w wojewódzkim konkursie na porządek w gospodarstwach. W tym samym konkursie czternastu dyrektorów ukarano za rażące zaniedbania. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) W listopadzie 1972 roku dyrektor innego PGR mówił dziennikarzowi, że w Gockowie i [Bińczu](https://adamzorib.github.io/bincze/) odnawiają parki sami i większość prac mają na ukończeniu. U niego dopiero zaczynano. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72133) Rok później dwaj pracownicy z Gockowa byli wśród najlepszych kombajnistów ziemniaczanych w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
 
 ### Oborowa w Belwederze
 
@@ -334,7 +334,7 @@ W lutym 1989 roku gazeta sprawdziła, skąd wsie gminy Rzeczenica biorą ksią
 
 ### Po PGR-ze
 
-Kiedy PGR upadł, zostały mieszkania i mało pracy. Zimą 2001 roku dzieci z Gockowa, [Breńska](https://adamzorib.github.io/brensk/) i Zalesia pojechały gminnym autobusem na bal karnawałowy do remizy w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Było ich prawie trzydzieścioro. Organizatorka mówiła, że większość nigdy wcześniej nie była na balu przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) W 2002 roku kandydat na wójta mówił o tutejszych dzieciach, że są takie, „które ani razu nie były nawet w Człuchowie”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) Do miasta jest stąd ponad dwadzieścia kilometrów. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Kiedy PGR upadł, zostały mieszkania i mało pracy. Zimą 2001 roku dzieci z Gockowa, [Breńska](https://adamzorib.github.io/brensk/) i Zalesia pojechały gminnym autobusem na bal karnawałowy do remizy w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Było ich prawie trzydzieścioro. Organizatorka mówiła, że większość nigdy wcześniej nie była na balu przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) W 2002 roku kandydat na wójta mówił o tutejszych dzieciach, że są takie, „które ani razu nie były nawet w Człuchowie”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) Do miasta jest stąd ponad dwadzieścia kilometrów. W lipcu 2002 roku 44 dzieci dawnych pracowników PGR z gminy Rzeczenica było na dwutygodniowych koloniach nad morzem, w Jastrzębiej Górze. Pojechały też dzieci z Gockowa. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404) W 2007 roku radny z Zalesia mówił, że w wakacje nie dociera do jego wsi żaden autobus. Chciał, żeby autobus ze Świdwina zjeżdżał cztery kilometry z drogi i zabierał ludzi z Zalesia i Gockowa. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Czy się udało, nie wiemy. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Żurawie
 
@@ -461,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1989** — We wsi działa punkt biblioteczny. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
 **II 2001** — Dzieci jadą na bal przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+**VII 2002** — Dzieci dawnych pracowników PGR na koloniach nad morzem. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404)
 
 **1 IV 2005** — Gazeta pisze o żurawiach. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
@@ -921,6 +923,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Hamburgischer Correspondent, 26 II 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BUMTTQATECKIDKCZRNWT7K3IO6JGZPAY?issuepage=9) · DE  
    S. 9, „Mit gefälschten Ausweispapieren”: ostrzeżenie policji przed oszustem z podrobionymi papierami. — Odczyt ze skanu · XII 2026
+
+97. [Głos Koszaliński, 5 XI 1972, nr 310 (6431)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72133) · PL  
+   S. 3: reportaż o parkach przy PGR, rozmowa z dyrektorem gospodarstwa w Buchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404) · PL  
+   S. 6: dzieci z rodzin popegeerowskich z gminy Rzeczenica na koloniach w Jastrzębiej Górze. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
+   S. 2: rozmowa z nowym radnym gminy Rzeczenica, mieszkańcem Zalesia, o braku autobusu w wakacje. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
