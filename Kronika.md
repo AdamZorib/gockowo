@@ -96,15 +96,9 @@ Lista posłów Zjednoczonego Sejmu. Generał major von Prondzinski z Gotzkau mi
 
 W styczniu 1811 roku urodził się tu Hermann Dittmer. W szkole zapisano go jako Dittmar. Skończył gimnazjum w Szczecinku i studiował w Berlinie teologię i filologię. Potem był rektorem szkoły w [Debrznie](https://adamzorib.github.io/debrzno/) i pastorem pod Chełmnem. W protokole szkoła wpisała, że ojciec jest nieznany. W druku z 1907 roku dodano w przypisie, że był nim podobno właściciel dóbr Franz Theodor von Prondzinski. Tak samo nazywał się generał. [47](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439)
 
-### Wybrany, choć nie chciał
+### Kościół ze starymi organami
 
-4 kwietnia 1850 roku szesnastu wyborców z okręgu kwidzyńskiego głosowało na posłów do pruskiej izby. Generał z Gockowa dostał wszystkie szesnaście głosów. Najpierw się zgodził, potem odmówił, a w listopadzie zgodził się znowu. Urzędnicy szykowali już nowe wybory i nie wiedzieli, co zrobić. W styczniu 1851 roku izba uznała, że generał jednak jest posłem. [20](https://www.digitale-sammlungen.de/de/view/bsb10517690?page=176)
-
-![Szesnaście głosów na szesnaście](assets/general1851.webp)
-
-Sprawozdanie z pruskiej izby. Trzeci na liście jest generał z Gotzkau, który odmówił, a potem jednak się zgodził. [20](https://www.digitale-sammlungen.de/de/view/bsb10517690?page=176)
-
-Zmarł 13 czerwca 1852 roku w Gockowie. [15](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) Rodzinny grobowiec stał w parku. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) Wdowa przeżyła go o 34 lata. [27](https://www.digitale-sammlungen.de/de/view/bsb11500048?page=186)
+22 sierpnia 1841 roku poświęcono nowy kościół. Był z drewna i gliny, z wieżą i dwoma dzwonami. Kronikarz kościołów pisał, że wszystkie pięć świątyń w parafii [Olszanowo](https://adamzorib.github.io/olszanowo/) robi „najsmutniejsze wrażenie ubóstwa”. Tylko w Gockowie była zakrystia i małe stare organy. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
 ### Noc 17 maja 1845 roku
 
@@ -116,9 +110,15 @@ Bieber uciekł. Rysopis podawał spiczasty nos, „niespokojne spojrzenie”, za
 
 Gazeta z Palatynatu, z drugiego końca Niemiec, szuka siodlarza Biebera. Gdy ją drukowano, Bieber już siedział. [17](https://www.digitale-sammlungen.de/de/view/bsb10531132?page=271) [18](https://www.digitale-sammlungen.de/de/view/bsb10000656?page=603)
 
-### Kościół ze starymi organami
+### Wybrany, choć nie chciał
 
-22 sierpnia 1841 roku poświęcono nowy kościół. Był z drewna i gliny, z wieżą i dwoma dzwonami. Kronikarz kościołów pisał, że wszystkie pięć świątyń w parafii [Olszanowo](https://adamzorib.github.io/olszanowo/) robi „najsmutniejsze wrażenie ubóstwa”. Tylko w Gockowie była zakrystia i małe stare organy. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
+4 kwietnia 1850 roku szesnastu wyborców z okręgu kwidzyńskiego głosowało na posłów do pruskiej izby. Generał z Gockowa dostał wszystkie szesnaście głosów. Najpierw się zgodził, potem odmówił, a w listopadzie zgodził się znowu. Urzędnicy szykowali już nowe wybory i nie wiedzieli, co zrobić. W styczniu 1851 roku izba uznała, że generał jednak jest posłem. [20](https://www.digitale-sammlungen.de/de/view/bsb10517690?page=176)
+
+![Szesnaście głosów na szesnaście](assets/general1851.webp)
+
+Sprawozdanie z pruskiej izby. Trzeci na liście jest generał z Gotzkau, który odmówił, a potem jednak się zgodził. [20](https://www.digitale-sammlungen.de/de/view/bsb10517690?page=176)
+
+Zmarł 13 czerwca 1852 roku w Gockowie. [15](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) Rodzinny grobowiec stał w parku. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) Wdowa przeżyła go o 34 lata. [27](https://www.digitale-sammlungen.de/de/view/bsb11500048?page=186)
 
 ### Córka generała
 
@@ -146,6 +146,10 @@ Na północ od dworu skrót Zgl. oznacza cegielnię. Przez środek biegnie zagi�
 
 Okręg numer 6 nazwano Gotzkau. Urzędnika jeszcze nie było: „zostanie podany później”. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+### Pan z Gockowa kandyduje
+
+17 września 1879 roku katolicy niemieccy i polscy spotkali się w Chojnicach z konserwatystami. Chcieli razem wystawić kandydatów do sejmu pruskiego. Wybrali dwóch. Jednym był Strehl z [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/), na którego zgodzili się Polacy. Drugim był konserwatysta von Münchow z Gockowa, najpewniej rotmistrz Ernst, mąż Idy. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PGZEPOUKJCHSAPQSVMF2CRAHYKY5Y6V?issuepage=9) Konserwatystów przyszło na spotkanie tylko trzech. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ6D3MEVNNJPJZXR7IPATA5OTLIFYT5U?issuepage=5) Trzy tygodnie później obaj kandydaci przegrali. Posłami zostali landrat z Człuchowa i dyrektor krajowy Wehr. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R25MEQ5EJO4GQS3TNT464AEJDSXJLDKJ?issuepage=6)
+
 ### Dwieście osób pod trzynastoma dachami
 
 W 1885 roku mieszkało tu 145 osób, w 1910 roku 214. Domów było wtedy trzynaście. W jednym mieszkało więc średnio ponad szesnaście osób. Piętnaście osób podało język polski. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
@@ -153,10 +157,6 @@ W 1885 roku mieszkało tu 145 osób, w 1910 roku 214. Domów było wtedy tr
 ![Spis z 1910 roku](assets/g1910.webp)
 
 214 mieszkańców w trzynastu domach. Piętnaście osób podało język polski. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
-
-### Pan z Gockowa kandyduje
-
-17 września 1879 roku katolicy niemieccy i polscy spotkali się w Chojnicach z konserwatystami. Chcieli razem wystawić kandydatów do sejmu pruskiego. Wybrali dwóch. Jednym był Strehl z [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/), na którego zgodzili się Polacy. Drugim był konserwatysta von Münchow z Gockowa, najpewniej rotmistrz Ernst, mąż Idy. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PGZEPOUKJCHSAPQSVMF2CRAHYKY5Y6V?issuepage=9) Konserwatystów przyszło na spotkanie tylko trzech. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ6D3MEVNNJPJZXR7IPATA5OTLIFYT5U?issuepage=5) Trzy tygodnie później obaj kandydaci przegrali. Posłami zostali landrat z Człuchowa i dyrektor krajowy Wehr. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R25MEQ5EJO4GQS3TNT464AEJDSXJLDKJ?issuepage=6)
 
 ### Nauczyciel za 750 marek
 
@@ -330,13 +330,13 @@ W lutym 1989 roku gazeta sprawdziła, skąd wsie gminy Rzeczenica biorą ksią
 
 Kiedy PGR upadł, zostały mieszkania i mało pracy. Zimą 2001 roku dzieci z Gockowa, [Breńska](https://adamzorib.github.io/brensk/) i Zalesia pojechały gminnym autobusem na bal karnawałowy do remizy w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Było ich prawie trzydzieścioro. Organizatorka mówiła, że większość nigdy wcześniej nie była na balu przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) W 2002 roku kandydat na wójta mówił o tutejszych dzieciach, że są takie, „które ani razu nie były nawet w Człuchowie”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) Do miasta jest stąd ponad dwadzieścia kilometrów. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
-### Wiadro i wiader
-
-Na początku tego wieku ziemię w Gockowie zaczął uprawiać rolnik z Francji. Robił to ekologicznie. W 2006 roku opowiedział gazecie, że uczy się polskiego ze słownikiem i nawet to nie jest proste: „Usłyszę na przykład słowo wiader i nie wiem, że chodzi o odmienione słowo wiadro”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
-
 ### Żurawie
 
 Wiosną 2005 roku fotograf przyrody z [Biernatki](https://adamzorib.github.io/biernatka/) powiedział gazecie, gdzie najłatwiej zobaczyć żurawie: „w rejonie Gockowa i Wyczech”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) Te ptaki lubią mokre łąki. Może więc to jezioro nie znikło do końca.
+
+### Wiadro i wiader
+
+Na początku tego wieku ziemię w Gockowie zaczął uprawiać rolnik z Francji. Robił to ekologicznie. W 2006 roku opowiedział gazecie, że uczy się polskiego ze słownikiem i nawet to nie jest proste: „Usłyszę na przykład słowo wiader i nie wiem, że chodzi o odmienione słowo wiadro”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 ### Pałac do wzięcia
 
