@@ -204,6 +204,14 @@ Czy chodziło o marcowy pożar u Bauchmannów, nie wiemy.
 
 W urzędzie w Gockowie zapisano śmierć żołnierzy z okolicy. Theodor Pijoch, urodzony tu w listopadzie 1898 roku, zginął w lipcu 1918 roku. Miał dziewiętnaście lat. [45](http://www.denkmalprojekt.org/2020/gotzkau-standesamt_kreis-schlochau_wk1_pommern.html)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 30 wpisów z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 22 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [75](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Theodor Pijoch, znany z tutejszego urzędu, jest na liście z września 1918 roku. Przy nazwisku Ernst Lenz jest kłopot. W listopadzie 1917 roku podano, że nie żyje, a w 1918 i 1919 roku, że jest ranny. To pomyłka albo różni ludzie. [75](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Wieś bez ani jednego chłopa
 
 ### Gockowo znika z listy
@@ -329,6 +337,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1907** — Nagroda dla Alberta Rohdego. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599318)
 
 **1 XII 1910** — Spis: 214 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
 
 **1925** — Nowy dzwon z Apoldy. [50](https://archive.org/details/diehofglockengie0000schi)
 
@@ -520,7 +530,7 @@ Zur Familienforschung: Standesamt Gotzkau seit 1. Oktober 1874. Evangelische Kir
 Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
 
 1. [F. W. Kasiski, Uebersichts-Karte von den in der Umgegend von Neustettin gefundenen Alterthümern, Gdańsk 1881](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=143) · DE  
-   Mapa 1:200 000: między Gotzkau, Richenwalde i Rittersbergiem cztery trójkąty, znak „Grabhügel” (kurhan). — Odczyt ze skanu · XII 2026
+   Mapa 1:200 000: między Gotzkau, Richenwalde i Rittersbergiem cztery trójkąty, znak „Grabhügel” (kurhan). — Odczyt ze skanu · XII 2026
 
 2. [F. W. Kasiski, Schriften der Naturforschenden Gesellschaft in Danzig, nowa seria, t. III](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) · DE  
    S. 33–34: kurhany zaczynają się milę na wschód od Hammersteinu, „bei Losen und bei Gotzkau”. Obraz sprawdzony przy kronice Łoży. — Sprawdzono ze źródłem · XII 2026
@@ -559,7 +569,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 113–114, nr 1282: cztery działy Gotzkau, A–D; w dziale D „v. Beker-Gotzkowski”. — Odczyt ze skanu · XII 2026
 
 14. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, Berlin 1806](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802. Gotzkau, na północny wschód bagno z oczkami wody. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802. Gotzkau, na północny wschód bagno z oczkami wody. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
 
 15. [A. Szutowicz, artykuł o generale Prądzyńskim, Biuletyn „Kawaliera”, nr 4/2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) · PL  
    Życiorys Franza Theodora von Prondzynskiego za M. Dzięcielskim, Pomorskie sylwetki, s. 147–149. — Tekst rozpoznany maszynowo · XII 2026
@@ -583,7 +593,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 132–133, nr 95: Rittergut Gotzkau, parafia ewangelicka Elsenau, katolicka Förstenau, szkoła w Loosen, 122 mieszkańców. — Odczyt ze skanu · XII 2026
 
 22. [Karte des Deutschen Reiches 1:100 000, ark. 160 Friedland i. Westpr., pomiar 1874](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · MAPA  
-   Gotzkau z cegielnią (Zgl.) na północ od dworu. Oglądano starszy druk bez daty, BN ZZK S-4 547; adres prowadzi do druku z 1917. — Odczyt ze skanu · XII 2026
+   Gotzkau z cegielnią (Zgl.) na północ od dworu. Oglądano starszy druk bez daty, BN ZZK S-4 547; adres prowadzi do druku z 1917. — Odczyt ze skanu · XII 2026
 
 23. [R. Jehke, Amtsbezirk Loosen, Territoriale Veränderungen in Deutschland](https://www.territorial.de/pommern/schlocha/loosen.htm) · DE  
    Okręg od 18 VI 1874; 17 X 1928 połączenie obszarów dworskich Gotzkau i Richenwalde w gminę Richenwalde. — Sprawdzono ze źródłem · XII 2026
@@ -607,7 +617,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Mandat po v. Münchowie, zmarłym 3 lipca 1890; następca baron von der Goltz z Pagdanzigu. — Tekst rozpoznany maszynowo · XII 2026
 
 30. [Der Gesellige, nr 211 z 9 IX 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_211_245966) · DE  
-   Administrator w Gotzkau, porucznik Loeschke, kupuje majątek w Małej Kloni za 135 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   Administrator w Gotzkau, porucznik Loeschke, kupuje majątek w Małej Kloni za 135 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 31. [Amtsblatt der Regierung zu Marienwerder 1894, nowa parafia w Rzeczenicy](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) · DE  
    S. 352: Gotzkau od 1 XI 1894 z parafią Stegers. — Sprawdzono ze źródłem · XII 2026
@@ -741,6 +751,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 74. [Thorner Zeitung, 9 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1) · DE  
    Wiadomość o pożarze domu robotnika w majątku Gotzkow. — Odczyt ze skanu · XII 2026
 
+75. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 30 wpisów z miejscem Gotzkau, Kreis Schlochau, 22 różne nazwiska z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Gotzkow. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Położenie dawnego jeziora to nasz wniosek z porównania trzech map. Sołtys i inni dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat trzydziestych, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Położenie dawnego jeziora to nasz wniosek z porównania trzech map. Sołtys i inni dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat trzydziestych, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
