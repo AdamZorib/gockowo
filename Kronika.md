@@ -218,6 +218,18 @@ Zaczął się spór o to, czy sprawę może rozpatrzyć sąd w Chojnicach. Dos
 
 Początek orzeczenia numer 125. W trzecim akapicie jest Gotzkau i czternaście krów po 430 marek. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
+### „Fortuna”
+
+W październiku 1899 roku przed sądem w Stuttgarcie, na południu Niemiec, stanął Richard Haß „z Gotzkau”. To najpewniej Gockowo, choć powiatu gazety nie podały. Miał 23 lata. Jedna gazeta pisała, że z zawodu jest stolarzem, druga, że kowalem. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43NOSY2K2QH6KGDNITQ72V3SW7RHZHWG?issuepage=3) [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSO224LZAUWJIL6JZQ4FZ2NHXX53BULA?issuepage=13)
+
+Haß zakładał biura pośrednictwa pracy i szybko je sprzedawał. Za dwa dostał po 400 marek. Potem otworzył w Strasburgu „Fortunę”, a po kilku miesiącach jej filię w Stuttgarcie. W reklamach pisał o „międzynarodowym instytucie” i „zakładzie pierwszej rangi”. Wolne posady brał po prostu z ogłoszeń w gazetach. Tę filię też sprzedał, za 600 marek. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43NOSY2K2QH6KGDNITQ72V3SW7RHZHWG?issuepage=3) [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSO224LZAUWJIL6JZQ4FZ2NHXX53BULA?issuepage=13)
+
+![Proces w Stuttgarcie](assets/fortuna1899.webp)
+
+Początek relacji. Richard Haß „z Gotzkau”, 23 lata, zakładał i sprzedawał biura pośrednictwa pracy. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSO224LZAUWJIL6JZQ4FZ2NHXX53BULA?issuepage=13)
+
+Sąd udowodnił mu dwa oszustwa. Za każdym razem wziął od człowieka szukającego pracy pięć marek zaliczki, choć posady nie mógł załatwić. Dostał dwa miesiące i piętnaście dni więzienia. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43NOSY2K2QH6KGDNITQ72V3SW7RHZHWG?issuepage=3) [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSO224LZAUWJIL6JZQ4FZ2NHXX53BULA?issuepage=13)
+
 ### Nie dotykać
 
 Na 3 i 5 lipca 1900 roku dwa pułki artylerii zapowiedziały strzelanie ostrymi pociskami. Teren wyznaczały między innymi Gockowo, Zalesie, Olszanowo, Łoża i Wyczechy. Od siódmej do dziesiątej rano teren miał być zamknięty. Przejścia mieli pilnować wartownicy. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
@@ -251,6 +263,8 @@ Czy chodziło o marcowy pożar u Bauchmannów, nie wiemy.
 W styczniu 1910 roku gazeta z Torunia wydrukowała długą listę odznaczonych. Wilhelm Rohde, robotnik z majątku w Gockowie, dostał Powszechną Odznakę Honorową, po niemiecku „Allgemeines Ehrenzeichen”. Obok niego są na liście drwal, przewoźnik, kościelny i starszy listonosz. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) Czy Wilhelm był krewnym Alberta Rohdego, nie wiemy.
 
 Tę samą odznakę dostał w 1896 roku Nitz, „Hofmeister” w Gockowie. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) Tak nazywano człowieka, który pilnował pracy na folwarku.
+
+W marcu 1905 roku Johann Schulz z Gockowa dostał piętnaście marek. Był inwalidą wojennym. Pieniądze pochodziły z fundacji, którą założył Hoff, dostawca dworu z Berlina. Wybrano tylko szesnaście osób. Wypłata miała być 22 marca, w dzień urodzin dawnego cesarza Wilhelma I. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BRMES3E5FE54OCXOWPMUFN2IZ7BAHAYI?issuepage=2)
 
 ### Wielka rzeźnia
 
@@ -430,11 +444,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VIII 1899** — Baron von der Goltz spada z konia. Gazeta mylnie podaje, że zginął. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
+**6 X 1899** — Richard Haß, najpewniej z Gockowa, skazany w Stuttgarcie. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSO224LZAUWJIL6JZQ4FZ2NHXX53BULA?issuepage=13)
+
 **26 V 1900** — Wyrok Sądu Rzeszy. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
 **3 i 5 VII 1900** — Zapowiedziane strzelanie ostrymi pociskami. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 **1902** — Nowe organy z warsztatu Grüneberga. [39](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=549)
+
+**22 III 1905** — Piętnaście marek dla inwalidy Johanna Schulza. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BRMES3E5FE54OCXOWPMUFN2IZ7BAHAYI?issuepage=2)
 
 **III 1907** — Pożar domu robotnika w majątku. Ginie dziecko. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1)
 
@@ -973,6 +991,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. 25 lutego: Olszanowo. 26 lutego: Wyczechy, Breńsk, Rzeczenica i Grodzisko. Gockowa nie ma. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Schwäbische Tagwacht, 9 X 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43NOSY2K2QH6KGDNITQ72V3SW7RHZHWG?issuepage=3) · DE  
+   S. 3, proces w Stuttgarcie: „gelernter Schreiner Richard Haß von Gotzkau”. — Odczyt ze skanu · XII 2026
+
+108. [Neues Tagblatt, Stuttgart, 9 X 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSO224LZAUWJIL6JZQ4FZ2NHXX53BULA?issuepage=13) · DE  
+   S. 13, ten sam proces z 6 października: „ledige Schmied Richard Haß von Gotzkau”. — Odczyt ze skanu · XII 2026
+
+109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 III 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BRMES3E5FE54OCXOWPMUFN2IZ7BAHAYI?issuepage=2) · DE  
+   S. 2, pieniądze z fundacji Hoffa dla 16 inwalidów wojennych. Numer 15: „Schulz, Johann, in Gotzkau, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
