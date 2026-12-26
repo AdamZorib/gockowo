@@ -242,9 +242,9 @@ W urzędzie w Gockowie zapisano śmierć żołnierzy z okolicy. Theodor Pijoc
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 30 wpisów z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 22 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 34 wpisy z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 25 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 7 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [75](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1915 roku: Herm. Ladtkau, Max Domke, Otto Krause, Paul Arndt. Z 1917 roku: August Braun, Ernst Lenz. Z 1918 roku: Theodor Pijoch. [75](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Theodor Pijoch, znany z tutejszego urzędu, jest na liście z września 1918 roku. Przy nazwisku Ernst Lenz jest kłopot. W listopadzie 1917 roku podano, że nie żyje, a w 1918 i 1919 roku, że jest ranny. To pomyłka albo różni ludzie. [75](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -386,7 +386,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 IX 1912** — Żołnierze z manewrów dostają kwatery we wsi. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
 
-**1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 7 nazwiskach słowo „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
 
 **1925** — Nowy dzwon z Apoldy. [50](https://archive.org/details/diehofglockengie0000schi)
 
@@ -800,7 +800,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość o pożarze domu robotnika w majątku Gotzkow. — Odczyt ze skanu · XII 2026
 
 75. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 30 wpisów z miejscem Gotzkau, Kreis Schlochau, 22 różne nazwiska z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Gotzkow. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 34 wpisy z miejscem Gotzkau, Kreis Schlochau, 25 różnych nazwisk z imieniem, 7 ze słowem „tot”. Także z przekręconą nazwą, na przykład Gotzkow. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 76. [Der Gesellige (Grudziądz), nr 64, 17 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9) · DE  
    Ogłoszenie zarządcy Treichla z Gotzkow: dwie klacze na sprzedaż — Odczyt ze skanu · XII 2026
