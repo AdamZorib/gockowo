@@ -264,6 +264,16 @@ Większość żołnierzy nocowała w okolicznych wsiach i na poligonie. Na li�
 
 W urzędzie w Gockowie zapisano śmierć żołnierzy z okolicy. Theodor Pijoch, urodzony tu w listopadzie 1898 roku, zginął w lipcu 1918 roku. Miał dziewiętnaście lat. [45](http://www.denkmalprojekt.org/2020/gotzkau-standesamt_kreis-schlochau_wk1_pommern.html)
 
+### Osiem tysięcy cetnarów brukwi
+
+W październiku 1914 roku, niecałe trzy miesiące po wybuchu wojny, majątek Gockowo szukał przez gazetę pługa parowego albo motorowego. Do zaorania było około tysiąca mórg, czyli mniej więcej 250 hektarów. Pług był potrzebny jak najszybciej. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVNSEMLCF22Q72JCVY4YG7D6UROCABUE?issuepage=8) W sierpniu 1916 roku majątek znowu szukał pługa, tym razem na trzysta mórg. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T57XVTZJ247TPV43TU5XHKMV3BGJFYUN?issuepage=8) Dlaczego nie orano końmi, ogłoszenia nie mówią. Najpewniej brakowało koni i ludzi.
+
+Jesienią 1916 roku dwór miał za to dużo warzyw na sprzedaż. Osiemset cetnarów białej kapusty, 75 czerwonej, sto szpinaku, 150 jarmużu i osiem tysięcy cetnarów brukwi do jedzenia. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLPDIP3OLZYT6B3JGWG5LVJQIGVIBS7K?issuepage=10) Cetnar to pięćdziesiąt kilogramów, więc samej brukwi było czterysta ton.
+
+![„8000 Speisewruken”](assets/u_warzywa1916.webp)
+
+Kapusta, szpinak, jarmuż i osiem tysięcy cetnarów brukwi. Ogłoszenie majątku z października 1916 roku. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLPDIP3OLZYT6B3JGWG5LVJQIGVIBS7K?issuepage=10)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 34 wpisy z miejscem Gotzkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Gotzkow. To 25 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 7 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
@@ -431,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1911** — Prowincja przyznaje pieniądze na przedłużenie szosy do Krzemieniewa. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6)
 
 **10 IX 1912** — Żołnierze z manewrów dostają kwatery we wsi. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
+
+**X 1914** — Majątek szuka pługa na tysiąc mórg. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVNSEMLCF22Q72JCVY4YG7D6UROCABUE?issuepage=8)
 
 **1914–1919** — Listy strat z wojny. Przy 7 nazwiskach słowo „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
@@ -932,6 +944,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
    S. 2: rozmowa z nowym radnym gminy Rzeczenica, mieszkańcem Zalesia, o braku autobusu w wakacje. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Deutsche Tageszeitung, 23 X 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVNSEMLCF22Q72JCVY4YG7D6UROCABUE?issuepage=8) · DE  
+   S. 8: ogłoszenie, majątek szuka pługa parowego albo motorowego. — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Tageszeitung, 12 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T57XVTZJ247TPV43TU5XHKMV3BGJFYUN?issuepage=8) · DE  
+   S. 8: ogłoszenie, majątek szuka pługa motorowego. — Odczyt ze skanu · XII 2026
+
+102. [Deutsche Tageszeitung, 9 X 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLPDIP3OLZYT6B3JGWG5LVJQIGVIBS7K?issuepage=10) · DE  
+   S. 10: ogłoszenie, majątek sprzedaje warzywa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
