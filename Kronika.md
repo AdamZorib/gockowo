@@ -248,7 +248,7 @@ Tę samą odznakę dostał w 1896 roku Nitz, „Hofmeister” w Gockowie. [79
 
 Von Münchow z Gockowa, najpewniej Adalbert, był wspólnikiem w dużej rzeźni z chłodnią. Stała pod Człuchowem, na gruntach [Ględowa](https://adamzorib.github.io/gledowo/). Zbudował ją ziemianin, doktor von Ganse, razem ze spółdzielnią. Interes upadł i Ganse stracił 120 tysięcy marek. Mimo to założył nową spółkę, już z Münchowem. Kierownik przysyłał Gansemu świetne wyniki, a on i tak musiał dopłacać. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
 
-Kierownika zwolniono i poszedł do sądu. Dwaj rzeźnicy poświadczyli w jego sprawie nieprawdę. W maju 1911 roku gazeta podała, że sąd w Chojnicach skazał każdego z nich na pół roku więzienia. Münchow już wtedy nie żył. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) W sierpniu ta spółka upadła. Pisze o tym [kronika Ględowa](https://adamzorib.github.io/gledowo/#tartak).
+Kierownika zwolniono i poszedł do sądu. Dwaj rzeźnicy poświadczyli w jego sprawie nieprawdę. W maju 1911 roku gazeta podała, że sąd w Chojnicach skazał każdego z nich na pół roku więzienia. Münchow już wtedy nie żył. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) W sierpniu ta spółka upadła. Pisze o tym [kronika Ględowa](https://adamzorib.github.io/gledowo/#rzeznia1910).
 
 ### Pieniądze na szosę
 
