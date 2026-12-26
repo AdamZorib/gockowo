@@ -156,6 +156,16 @@ Majątek prowadziła wdowa Ida, córka generała. [41](https://archive.org/detai
 
 W 1892 roku zarządca z Gockowa, porucznik Loeschke, poszedł na swoje. Kupił majątek w Małej Kloni za 135 tysięcy marek. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_211_245966)
 
+### Łagodna jak baranek
+
+W marcu 1894 roku zarządca Treichel ogłosił w gazecie, że majątek w Gockowie sprzedaje dwie klacze pod siodło. Obie miały po sześć lat. Kara, z Prus Wschodnich, była „lammfromm”, łagodna jak baranek. Nadawała się dla oficera piechoty, starszego pana albo damy. Kosztowała 910 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+
+Gniada była elegancka i szybka. Była już na ćwiczeniach pod oficerem kawalerii. Miała jednak wadę i ogłoszenie o niej mówi: „etwas Krippensetzer”. Tak nazywano konie, które opierają zęby o żłób i łykają powietrze. Dlatego kosztowała tylko 605 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+
+![„2 Reitpferde”](assets/u_konie1894.webp)
+
+Po polsku: dwa konie pod siodło. „Dom. Gotzkow bei Stegers” to majątek w Gockowie koło Rzeczenicy. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+
 ### Wojna na niby
 
 W 1895 roku pismo dla oficerów wydrukowało wzorcowy plan ćwiczeń koło obozu w Czarnem. Kapitan B. ma stać „na skrzyżowaniu dróg w Gockowie” dziesięć po ósmej rano. To tajne. Jego przeciwnik, kapitan A., rusza z obozu i dostaje kartkę z uwagami. Dwie pierwsze brzmią: „Nieprzyjaciel nosi opaski na hełmach. W żadnym razie nie wolno niszczyć pól”. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
@@ -182,6 +192,16 @@ Zaczął się spór o to, czy sprawę może rozpatrzyć sąd w Chojnicach. Dos
 
 Początek orzeczenia numer 125. W trzecim akapicie jest Gotzkau i czternaście krów po 430 marek. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
+### Nie dotykać
+
+Na 3 i 5 lipca 1900 roku dwa pułki artylerii zapowiedziały strzelanie ostrymi pociskami. Teren wyznaczały między innymi Gockowo, Zalesie, Olszanowo, Łoża i Wyczechy. Od siódmej do dziesiątej rano teren miał być zamknięty. Przejścia mieli pilnować wartownicy. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
+![„Schießen mit scharfer Munition”](assets/u_strzelanie1900.webp)
+
+Po polsku: strzelanie ostrą amunicją. Ogłoszenie dwóch pułków z 29 czerwca, wśród miejscowości jest Gotzkau. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
+Wojsko ostrzegało też przed pociskami, które nie wybuchły. Kto taki znajdzie, ma go nie ruszać i od razu dać znać pułkom. Mógł wybuchnąć „już przy lekkim dotknięciu”. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
 ### Organy ze Szczecina
 
 W 1902 roku kościół dostał nowe organy z warsztatu Grüneberga ze Szczecina. Na tej samej liście z tego roku są organy katedry w Ratzeburgu. [39](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=549) [40](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=553) Co się z nimi później stało, nie wiemy.
@@ -199,6 +219,22 @@ Na początku marca 1907 roku w majątku spłonął dom, w którym mieszkał r
 W czerwcu 1907 roku urzędowa gazeta podała, że robotnik Albert Rohde z Gockowa dostał 30 marek nagrody. Uratował roczne dziecko przed spaleniem. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599318) Tylko tyle. Ani imienia dziecka, ani tego, co się paliło.
 
 Czy chodziło o marcowy pożar u Bauchmannów, nie wiemy.
+
+### Odznaka dla robotnika
+
+W styczniu 1910 roku gazeta z Torunia wydrukowała długą listę odznaczonych. Wilhelm Rohde, robotnik z majątku w Gockowie, dostał Powszechną Odznakę Honorową, po niemiecku „Allgemeines Ehrenzeichen”. Obok niego są na liście drwal, przewoźnik, kościelny i starszy listonosz. [79](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) Czy Wilhelm był krewnym Alberta Rohdego, nie wiemy.
+
+Tę samą odznakę dostał w 1896 roku Nitz, „Hofmeister” w Gockowie. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) Tak nazywano człowieka, który pilnował pracy na folwarku.
+
+### Pieniądze na szosę
+
+W grudniu 1911 roku wydział prowincjonalny, czyli zarząd prowincji, przyznał powiatowi człuchowskiemu 18 292 marki. Szosę z Gockowa przez [Wyczechy](https://adamzorib.github.io/wyczechy/) i [Domisław](https://adamzorib.github.io/domislaw/) chciano przedłużyć do [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). [80](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6) Pieniądze były więc najpewniej na nowy odcinek za Domisławiem. Szosa z Gockowa do Domisławia już wtedy istniała albo właśnie ją budowano. Kiedy nowy odcinek był gotowy, nie wiemy.
+
+### Deszcz na manewrach
+
+We wtorek 10 września 1912 roku koło Rzeczenicy zaczęły się wielkie ćwiczenia. Z samego Czarnego wyszło około pięciu tysięcy żołnierzy. Przyjechał też następca tronu. Przed południem zaczęło padać i padało już cały dzień. Około drugiej skończono ćwiczenia na ten dzień. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
+
+Większość żołnierzy nocowała w okolicznych wsiach i na poligonie. Na liście wsi są Gockowo i Zalesie. Gazeta nazwała te noclegi „Notquartiere”, czyli kwatery prowizoryczne. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) Ilu ludzi spało w Gockowie, nie napisała.
 
 ### Pierwsza wojna
 
@@ -318,9 +354,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 VII 1890** — Śmierć rotmistrza von Münchowa. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
 
+**17 III 1894** — Zarządca Treichel ogłasza sprzedaż dwóch klaczy. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+
 **1 XI 1894** — Gockowo trafia do nowej parafii w Rzeczenicy. [31](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
 **1895** — Plan ćwiczeń wojskowych z Gockowem. [73](https://archive.org/details/neuemilitrische10unkngoog/page/n272)
+
+**II 1896** — Gazeta pisze o odznace dla Nitza z folwarku. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1)
 
 **X 1897** — Pod młockarnią ginie Friedrich Michalke. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
 
@@ -330,13 +370,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 V 1900** — Wyrok Sądu Rzeszy. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
+**3 i 5 VII 1900** — Zapowiedziane strzelanie ostrymi pociskami. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
 **1902** — Nowe organy z warsztatu Grüneberga. [39](https://www.digitale-sammlungen.de/de/view/bsb00004249?page=549)
 
 **III 1907** — Pożar domu robotnika w majątku. Ginie dziecko. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599166/page/n1)
 
 **VI 1907** — Nagroda dla Alberta Rohdego. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599318)
 
+**I 1910** — Wilhelm Rohde, robotnik z majątku, na liście odznaczonych. [79](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6)
+
 **1 XII 1910** — Spis: 214 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**XII 1911** — Prowincja przyznaje pieniądze na przedłużenie szosy do Krzemieniewa. [80](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6)
+
+**10 IX 1912** — Żołnierze z manewrów dostają kwatery we wsi. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [75](https://doi.org/10.5281/zenodo.18330751)
 
@@ -753,6 +801,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 75. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 30 wpisów z miejscem Gotzkau, Kreis Schlochau, 22 różne nazwiska z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Gotzkow. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+76. [Der Gesellige (Grudziądz), nr 64, 17 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9) · DE  
+   Ogłoszenie zarządcy Treichla z Gotzkow: dwie klacze na sprzedaż — Odczyt ze skanu · XII 2026
+
+77. [Der Gesellige (Grudziądz), nr 31, 6 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) · DE  
+   Allgemeines Ehrenzeichen dla Nitza, Hofmeistra w Gotzkau — Odczyt ze skanu · XII 2026
+
+78. [Der Gesellige (Grudziądz), nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
+   Obwieszczenie 17. i 53. pułku artylerii polowej z 29 czerwca: strzelanie 3 i 5 lipca, ostrzeżenie przed niewybuchami — Odczyt ze skanu · XII 2026
+
+79. [„Die Presse”, Toruń, nr 15, I 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) · DE  
+   Lista odznaczonych: Wilhelm Rohde, robotnik w majątku Gotzkau, Allgemeines Ehrenzeichen — Odczyt ze skanu · XII 2026
+
+80. [„Die Presse”, Toruń, nr 301, 23 XII 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6) · DE  
+   Posiedzenia wydziału prowincjonalnego 19 i 20 grudnia: 18 292 marki dla powiatu na przedłużenie szosy do Krummensee — Odczyt ze skanu · XII 2026
+
+81. [„Die Presse”, Toruń, nr 216, IX 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) · DE  
+   „Vom Manöver des 17. Armeekorps”: przebieg ćwiczeń i lista wsi z kwaterami, wśród nich Gotzkau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
