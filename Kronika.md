@@ -112,7 +112,7 @@ Gazeta z Palatynatu, z drugiego końca Niemiec, szuka siodlarza Biebera. Gdy j
 
 ### Wybrany, choć nie chciał
 
-4 kwietnia 1850 roku szesnastu wyborców z okręgu kwidzyńskiego głosowało na posłów do pruskiej izby. Generał z Gockowa dostał wszystkie szesnaście głosów. Najpierw się zgodził, potem odmówił, a w listopadzie zgodził się znowu. Urzędnicy szykowali już nowe wybory i nie wiedzieli, co zrobić. W styczniu 1851 roku izba uznała, że generał jednak jest posłem. [20](https://www.digitale-sammlungen.de/de/view/bsb10517690?page=176)
+4 kwietnia 1850 roku szesnastu wyborców z okręgu kwidzyńskiego głosowało na posłów do pruskiej izby. Generał von Prondzynski z Gockowa dostał wszystkie szesnaście głosów. Najpierw się zgodził, potem odmówił, a w listopadzie zgodził się znowu. Urzędnicy szykowali już nowe wybory i nie wiedzieli, co zrobić. W styczniu 1851 roku izba uznała, że generał jednak jest posłem. [20](https://www.digitale-sammlungen.de/de/view/bsb10517690?page=176)
 
 ![Szesnaście głosów na szesnaście](assets/general1851.webp)
 
@@ -332,7 +332,7 @@ Kiedy PGR upadł, zostały mieszkania i mało pracy. Zimą 2001 roku dzieci z�
 
 ### Żurawie
 
-Wiosną 2005 roku fotograf przyrody z [Biernatki](https://adamzorib.github.io/biernatka/) powiedział gazecie, gdzie najłatwiej zobaczyć żurawie: „w rejonie Gockowa i Wyczech”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) Te ptaki lubią mokre łąki. Może więc to jezioro nie znikło do końca.
+Wiosną 2005 roku fotograf przyrody z [Biernatki](https://adamzorib.github.io/biernatka/) powiedział gazecie, gdzie najłatwiej zobaczyć żurawie: „w rejonie Gockowa i Wyczech”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) Te ptaki lubią mokre łąki. Może więc dawne jezioro Gockowo nie znikło do końca.
 
 ### Wiadro i wiader
 
