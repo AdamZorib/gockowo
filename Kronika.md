@@ -154,6 +154,14 @@ W 1885 roku mieszkało tu 145 osób, w 1910 roku 214. Domów było wtedy tr
 
 214 mieszkańców w trzynastu domach. Piętnaście osób podało język polski. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+### Pan z Gockowa kandyduje
+
+17 września 1879 roku katolicy niemieccy i polscy spotkali się w Chojnicach z konserwatystami. Chcieli razem wystawić kandydatów do sejmu pruskiego. Wybrali dwóch. Jednym był Strehl z [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/), na którego zgodzili się Polacy. Drugim był konserwatysta von Münchow z Gockowa, najpewniej rotmistrz Ernst, mąż Idy. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PGZEPOUKJCHSAPQSVMF2CRAHYKY5Y6V?issuepage=9) Konserwatystów przyszło na spotkanie tylko trzech. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ6D3MEVNNJPJZXR7IPATA5OTLIFYT5U?issuepage=5) Trzy tygodnie później obaj kandydaci przegrali. Posłami zostali landrat z Człuchowa i dyrektor krajowy Wehr. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R25MEQ5EJO4GQS3TNT464AEJDSXJLDKJ?issuepage=6)
+
+### Nauczyciel za 750 marek
+
+W lutym 1880 roku rotmistrz von Münchow szukał przez gazetę nauczyciela domowego. Najchętniej widziałby teologa. Uczniów miało być dwoje: chłopiec, lat dziewięć, i dziewczynka, lat siedem. Rotmistrz dawał mieszkanie z jedzeniem, pranie i 750 marek. Pisał, że dobrze by było, gdyby nauczyciel znał się na muzyce, ale nie jest to konieczne. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGLTFYEE4ABOMV7CDCGT4XQMNTKYWKMB?issuepage=6) Kto przyjechał, nie wiemy.
+
 ### Dwie wdowy
 
 Mężczyźni w tej rodzinie umierali wcześnie. W 1880 roku w domu w Gockowie zmarł czternastoletni Ernst, uczeń gimnazjum w Szczecinku. W tym jednym roku jego szkoła straciła siedmiu uczniów. [25](https://www.digitale-sammlungen.de/de/view/bsb11495542?page=31) [26](https://www.digitale-sammlungen.de/de/view/bsb11500042?page=104) Dziesięć lat później zmarł rotmistrz Ernst von Münchow, najpewniej ojciec chłopca, naczelnik okręgu i poseł sejmu prowincji. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) [29](https://www.digitale-sammlungen.de/de/view/bsb11480793?page=69)
@@ -171,6 +179,10 @@ Gniada była elegancka i szybka. Była już na ćwiczeniach pod oficerem kawale
 ![„2 Reitpferde”](assets/u_konie1894.webp)
 
 Po polsku: dwa konie pod siodło. „Dom. Gotzkow bei Stegers” to majątek w Gockowie koło Rzeczenicy. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_064_246746/page/n9)
+
+### Tryki i sadzeniaki
+
+W sierpniu 1895 roku majątek w Gockowie chciał sprzedać siedem tryków, czyli baranów do rozpłodu, rasy z gór Rhön. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KOZ6HNYUGXP3KZY7RROQDLLJPCJ5744P?issuepage=8) W lutym 1914 roku ogłaszał sadzeniaki odmiany „Ceres” i kartofle do jedzenia. Podał przy tym najbliższą stację, [Domisław](https://adamzorib.github.io/domislaw/), i pocztę, [Łożę](https://adamzorib.github.io/loza/). [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VVT4GCK5O76465DHNTWARUGWJWGJCMIW?issuepage=20)
 
 ### Wojna na niby
 
@@ -231,6 +243,12 @@ Czy chodziło o marcowy pożar u Bauchmannów, nie wiemy.
 W styczniu 1910 roku gazeta z Torunia wydrukowała długą listę odznaczonych. Wilhelm Rohde, robotnik z majątku w Gockowie, dostał Powszechną Odznakę Honorową, po niemiecku „Allgemeines Ehrenzeichen”. Obok niego są na liście drwal, przewoźnik, kościelny i starszy listonosz. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6) Czy Wilhelm był krewnym Alberta Rohdego, nie wiemy.
 
 Tę samą odznakę dostał w 1896 roku Nitz, „Hofmeister” w Gockowie. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n1) Tak nazywano człowieka, który pilnował pracy na folwarku.
+
+### Wielka rzeźnia
+
+Von Münchow z Gockowa, najpewniej Adalbert, był wspólnikiem w dużej rzeźni z chłodnią. Stała pod Człuchowem, na gruntach [Ględowa](https://adamzorib.github.io/gledowo/). Zbudował ją ziemianin, doktor von Ganse, razem ze spółdzielnią. Interes upadł i Ganse stracił 120 tysięcy marek. Mimo to założył nową spółkę, już z Münchowem. Kierownik przysyłał Gansemu świetne wyniki, a on i tak musiał dopłacać. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
+
+Kierownika zwolniono i poszedł do sądu. Dwaj rzeźnicy poświadczyli w jego sprawie nieprawdę. W maju 1911 roku gazeta podała, że sąd w Chojnicach skazał każdego z nich na pół roku więzienia. Münchow już wtedy nie żył. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) W sierpniu ta spółka upadła. Pisze o tym [kronika Ględowa](https://adamzorib.github.io/gledowo/#tartak).
 
 ### Pieniądze na szosę
 
@@ -366,6 +384,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1874** — Rusza urząd stanu cywilnego. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+**17 IX 1879** — Von Münchow z Gockowa kandyduje do sejmu pruskiego. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PGZEPOUKJCHSAPQSVMF2CRAHYKY5Y6V?issuepage=9)
+
+**II 1880** — Rotmistrz szuka nauczyciela dla dwojga dzieci. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGLTFYEE4ABOMV7CDCGT4XQMNTKYWKMB?issuepage=6)
+
 **1 XII 1885** — Spis: 145 mieszkańców. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176)
 
 **3 VII 1890** — Śmierć rotmistrza von Münchowa. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
@@ -397,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1910** — Wilhelm Rohde, robotnik z majątku, na liście odznaczonych. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_015_165040/page/n6)
 
 **1 XII 1910** — Spis: 214 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**V 1911** — Gazeta opisuje proces w sprawie rzeźni, w której miał udział von Münchow. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
 
 **XII 1911** — Prowincja przyznaje pieniądze na przedłużenie szosy do Krzemieniewa. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6)
 
@@ -865,6 +889,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Raport o stanie Gminy Rzeczenica za 2025 rok, s. 7](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=8) · PL  
    Gockowo: 78 mieszkańców na 31 XII 2025. — Sprawdzono ze źródłem · XII 2026
+
+89. [National-Zeitung, 21 IX 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PGZEPOUKJCHSAPQSVMF2CRAHYKY5Y6V?issuepage=9) · DE  
+   S. 9: spotkanie w Chojnicach i dwaj kandydaci do sejmu — Odczyt ze skanu · XII 2026
+
+90. [Königsberger Hartungsche Zeitung, 22 IX 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ6D3MEVNNJPJZXR7IPATA5OTLIFYT5U?issuepage=5) · DE  
+   S. 5: liberalna gazeta o tym samym porozumieniu — Odczyt ze skanu · XII 2026
+
+91. [National-Zeitung, 8 X 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R25MEQ5EJO4GQS3TNT464AEJDSXJLDKJ?issuepage=6) · DE  
+   S. 6: wyniki wyborów do sejmu pruskiego — Odczyt ze skanu · XII 2026
+
+92. [Der Reichsbote, 28 II 1880](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGLTFYEE4ABOMV7CDCGT4XQMNTKYWKMB?issuepage=6) · DE  
+   S. 6: ogłoszenie rotmistrza von Münchowa — Odczyt ze skanu · XII 2026
+
+93. [Deutsche Tageszeitung, 12 VIII 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KOZ6HNYUGXP3KZY7RROQDLLJPCJ5744P?issuepage=8) · DE  
+   S. 8: ogłoszenie o sprzedaży siedmiu tryków — Odczyt ze skanu · XII 2026
+
+94. [Deutsche Tageszeitung, 10 II 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VVT4GCK5O76465DHNTWARUGWJWGJCMIW?issuepage=20) · DE  
+   S. 20: ogłoszenie majątku w Gockowie o sadzeniakach — Odczyt ze skanu · XII 2026
+
+95. [Deutsche Tageszeitung, 8 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) · DE  
+   S. 7: proces w Chojnicach w sprawie rzeźni pod Człuchowem — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
