@@ -126,6 +126,12 @@ Gazeta z Palatynatu, z drugiego końca Niemiec, szuka siodlarza Biebera. Gdy j
 
 Sąsiednie Zalesie, czyli Richenwalde, należało do rodziny von Wedelstädt. Albert Ferdinand von Wedelstädt urodził się tam w 1809 roku, uczył się w gimnazjum w Szczecinku i przejął majątek. Umarł w [Człuchowie](https://adamzorib.github.io/czluchow/) 7 maja 1865 roku. W 1907 roku szkoła napisała o nim, że majątek był w rodzinie od sześciuset lat. [70](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n12) Dowodu nie podała i my go nie znamy.
 
+### Podpis rotmistrza
+
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. „E. v. Münchow” z Gockowa, rotmistrz w stanie spoczynku, zapisał się na tysiąc talarów. [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) To najpewniej Ernst, mąż Idy. Na tyle samo zapisał się D. Rieck z [Łoży](https://adamzorib.github.io/loza/). [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
+
+Czy Münchow zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Kolej powstała. W 1899 roku na stację w Domisławiu miały przyjechać krowy dla dworu. [37](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
+
 ## 1871–1918 · Czternaście krów i nowe organy
 
 ### Mała wioska, duży urząd
@@ -347,6 +353,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 VI 1852** — Śmierć generała. [15](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385)
 
 **7 X 1864** — Ślub Idy von Prondzynskiej z Ernstem von Münchowem. [48](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up)
+
+**IV 1870** — Lista zapisów na udziały w kolei. Von Münchow stoi na niej z tysiącem talarów. [82](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
 **1 X 1874** — Rusza urząd stanu cywilnego. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -819,6 +827,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Die Presse”, Toruń, nr 216, IX 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714/page/n1) · DE  
    „Vom Manöver des 17. Armeekorps”: przebieg ćwiczeń i lista wsi z kwaterami, wśród nich Gotzkau — Odczyt ze skanu · XII 2026
+
+82. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
+   S. 52, poz. 434: E. v. Münchow, Rittmeister a. D., Gotzkow, 1000 talarów. Obok Loosen (poz. 433) i Platzig (poz. 435). Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
