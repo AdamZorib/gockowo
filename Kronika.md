@@ -18,7 +18,9 @@ Każdy trójkąt to kopce grobowe. Kilka stoi między Gockowem, Zalesiem i Grod
 
 29 listopada 1367 roku, w przeddzień świętego Andrzeja, wielki mistrz Winrich von Kniprode wystawił w Świeciu [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) dla „naszego wiernego” Pecze Grudencza. Dał mu 30 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w Gotzkow „z jeziorem Gotzkow”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Pecze to zdrobnienie od Piotra, a nazwisko wskazuje pewnie na Grudziądz.
 
-W zamian Pecze miał stawiać się na wyprawy wojenne w lekkiej zbroi. Miał też pomagać budować nowe zamki, naprawiać stare i burzyć niepotrzebne. Płacił jednak mało. Wielki mistrz zapisał, że ziemia „jest tam chora”. Dziś powiedzielibyśmy: słaba, piaszczysta. Zamiast zwykłej daniny wystarczył więc korzec owsa od włóki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-89)
+
+W zamian Pecze miał stawiać się na wyprawy wojenne w lekkiej zbroi. Miał też pomagać budować nowe zamki, naprawiać stare i burzyć niepotrzebne. Płacił jednak mało. Wielki mistrz zapisał, że ziemia jest tam „crank”. Dziś to niemieckie słowo znaczy „chora”. Wtedy znaczyło przede wszystkim „słaba”. Zamiast zwykłej daniny wystarczył więc korzec owsa od włóki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Ziemia tam jest chora”](assets/przywilej1367.webp)
 
@@ -234,7 +236,7 @@ Sąd udowodnił mu dwa oszustwa. Za każdym razem wziął od człowieka szukają
 
 ### Ostre pociski w polach
 
-15 sierpnia 1898 roku w pola między Gockowem a Zalesiem strzelano ostrymi pociskami. Od piątej do jedenastej rano ćwiczył tu pułk artylerii. [34](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188)
+Na 15 sierpnia 1898 roku gazeta zapowiedziała ostre strzelanie 36. pułku artylerii polowej, od piątej do jedenastej rano. Gockowo i Zalesie były na liście miejscowości, które wyznaczały zagrożony teren. [34](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188)
 
 Na 3 i 5 lipca 1900 roku dwa pułki artylerii zapowiedziały strzelanie ostrymi pociskami. Teren wyznaczały między innymi Gockowo, Zalesie, Olszanowo, Łoża i Wyczechy. Od siódmej do dziesiątej rano teren miał być zamknięty. Przejścia mieli pilnować wartownicy. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
@@ -272,7 +274,7 @@ W styczniu 1910 roku gazeta z Torunia wydrukowała długą listę odznaczonyc
 
 ### Wielka rzeźnia
 
-Von Münchow z Gockowa, najpewniej Adalbert, był wspólnikiem w dużej rzeźni z chłodnią. Stała pod Człuchowem, na gruntach [Ględowa](https://adamzorib.github.io/gledowo/). Zbudował ją ziemianin, doktor von Ganse, razem ze spółdzielnią. Interes upadł i Ganse stracił 120 tysięcy marek. Mimo to założył nową spółkę, już z Münchowem. Kierownik przysyłał Gansemu świetne wyniki, a on i tak musiał dopłacać. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
+Adalbert von Münchow z Gockowa był wspólnikiem w dużej rzeźni z chłodnią. Stała pod Człuchowem, na gruntach [Ględowa](https://adamzorib.github.io/gledowo/). Zbudował ją dziedzic [Łoży](https://adamzorib.github.io/loza/#rada), doktor Max von Gause, razem ze spółdzielnią. W 1907 roku on i Münchow zostali kierownikami pierwszej spółki. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) Interes upadł i Gause stracił 120 tysięcy marek. Mimo to założył nową spółkę, znowu z Münchowem. Kierownik przysyłał Gausemu świetne wyniki, a on i tak musiał dopłacać. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
 
 Kierownika zwolniono i poszedł do sądu. Dwaj rzeźnicy poświadczyli w jego sprawie nieprawdę. W maju 1911 roku gazeta podała, że sąd w Chojnicach skazał każdego z nich na pół roku więzienia. Münchow już wtedy nie żył. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) W sierpniu ta spółka upadła. Pisze o tym [kronika Ględowa](https://adamzorib.github.io/gledowo/#rzeznia1910).
 
@@ -404,6 +406,12 @@ W Gockowie mieszkało wtedy 99 osób. [68](https://bibliotekacyfrowa.eu/dlibra
 
 Pałac jest w rejestrze zabytków od 1987 roku. [87](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-rzeczenica/palac-gockowo) W 2022 roku jego powojenne losy opisali Andrzej Szutowicz i Grażyna Borysewicz. Według nich do września 1992 roku pałac należał do PGR-u w [Wyczechach](https://adamzorib.github.io/wyczechy/), a oprócz biur i mieszkań była w nim świetlica. Ostatni mieszkaniec miał się wyprowadzić w 2009 roku. Potem pałac stał pusty i przez dwanaście lat nikt nie przystąpił do przetargu. [86](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=410:gockowo-generalska-rezydencja&catid=28&Itemid=292&lang=pl) Internetowa baza pałaców opisuje jego stan jednym słowem: „niszczejący”. [87](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-rzeczenica/palac-gockowo) Czy ktoś go potem kupił, nie ustaliliśmy.
 
+### Pomarańczowe liczby
+
+Jesienią 2025 roku na drzewach przy drodze z [Wyczech](https://adamzorib.github.io/wyczechy/) do Gockowa ktoś namalował pomarańczowe liczby. [111](https://weekendfm.pl/?n=122862) Ludzie bali się, że drzewa zostaną wycięte. Zarząd powiatu napisał, że zrobiła to „nieuprawniona osoba”. Kilka dni później sprawę wyjaśniła firma z Koszalina. Opisywała tu przyrodę, bo koło Gockowa planowano farmę wiatrową. Burmistrz Czarnego powiedział, że firma nie uprzedziła o tym gminy, do której należał teren. Drzew nikt nie chciał wycinać. [109](https://weekendfm.pl/?n=122378) Policja uznała, że nie było wykroczenia. [111](https://weekendfm.pl/?n=122862)
+
+W październiku 2025 roku gmina Rzeczenica pokazała plan trzech wiatraków na południe od wsi. Do 12 grudnia można było zgłaszać uwagi, a na 2 grudnia zapowiedziano spotkanie w świetlicy w Gockowie. [110](https://weekendfm.pl/?n=122516) W sierpniu 2026 roku zaczął obowiązywać nowy plan całej gminy Rzeczenica. Pozwala stawiać wiatraki tylko w dwóch miejscach: koło Gockowa i koło [Brzezia](https://adamzorib.github.io/brzezie/). W obu trwały już przygotowania. [112](https://weekendfm.pl/?n=127928) Czy radni przyjęli osobny plan dla Gockowa i czy wiatraki staną, nie wiemy.
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -501,6 +509,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 IV 2005** — Gazeta pisze o żurawiach. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 **7 V 2010** — Pałac po dwóch nieudanych przetargach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+
+**X 2025** — Wyjaśnia się, kto namalował liczby na drzewach. [109](https://weekendfm.pl/?n=122378)
+
+**6 VIII 2026** — Nowy plan gminy pozwala na wiatraki koło Gockowa. [112](https://weekendfm.pl/?n=127928)
 
 ## Liczby, nazwy, osoby
 
@@ -996,6 +1008,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 108. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 III 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BRMES3E5FE54OCXOWPMUFN2IZ7BAHAYI?issuepage=2) · DE  
    S. 2, pieniądze z fundacji Hoffa dla 16 inwalidów wojennych. Numer 15: „Schulz, Johann, in Gotzkau, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
 
+109. [Radio Weekend FM, 7 X 2025](https://weekendfm.pl/?n=122378) · PL  
+   Pomarańczowe oznaczenia na drzewach między Wyczechami a Gockowem i ich wyjaśnienie. — Strona internetowa · XII 2026
+
+110. [Radio Weekend FM, 15 X 2025](https://weekendfm.pl/?n=122516) · PL  
+   Plan trzech wiatraków na południe od Gockowa, uwagi i spotkanie w świetlicy. — Strona internetowa · XII 2026
+
+111. [Radio Weekend FM, 6 XI 2025](https://weekendfm.pl/?n=122862) · PL  
+   Liczby na pniach: policja i Rada Miejska w Czarnem kończą sprawę. — Strona internetowa · XII 2026
+
+112. [Radio Weekend FM, 5 VIII 2026](https://weekendfm.pl/?n=127928) · PL  
+   Plan ogólny gminy Rzeczenica: wiatraki tylko koło Gockowa i Brzezia. — Strona internetowa · XII 2026
+
+113. [Deutscher Reichsanzeiger, 30 IV 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) · DE  
+   S. 38: pierwsza spółka rzeźni, jedenastu wspólników. Kierują nią Adalbert von Münchow i Max Gause. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Położenie dawnego jeziora to nasz wniosek z porównania trzech map. Sołtys i inni dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat trzydziestych, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Położenie dawnego jeziora to nasz wniosek z porównania trzech map. Sołtys i inni dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat trzydziestych, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Gockowa, w: Ziemia Czarne, https://adamzorib.github.io/gockowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
