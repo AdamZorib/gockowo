@@ -2,7 +2,7 @@
 
 Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
 
-## Do 1466 · Chora ziemia i jezioro na dodatek
+## Do 1466 · Słaba ziemia i jezioro na dodatek
 
 Gockowo leży przy bocznej drodze, półtora kilometra od szosy z Rzeczenicy do Czarnego. Jest tu park, stary pałac i rząd domów. Do 1945 roku osada nazywała się Gotzkau i przez prawie sześć wieków należała do szlachty. [52](http://igrek.amzp.pl/TK25_2268) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
@@ -14,7 +14,7 @@ Już w dziewiętnastym wieku miłośnik starożytności major Kasiski zauważy�
 
 Każdy trójkąt to kopce grobowe. Kilka stoi między Gockowem, Zalesiem i Grodziskiem. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=143)
 
-### Przywilej na chorą ziemię
+### Przywilej na słabą ziemię
 
 29 listopada 1367 roku, w przeddzień świętego Andrzeja, wielki mistrz Winrich von Kniprode wystawił w Świeciu [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) dla „naszego wiernego” Pecze Grudencza. Dał mu 30 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w Gotzkow „z jeziorem Gotzkow”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Pecze to zdrobnienie od Piotra, a nazwisko wskazuje pewnie na Grudziądz.
 
@@ -22,13 +22,13 @@ Każdy trójkąt to kopce grobowe. Kilka stoi między Gockowem, Zalesiem i Grod
 
 W zamian Pecze miał stawiać się na wyprawy wojenne w lekkiej zbroi. Miał też pomagać budować nowe zamki, naprawiać stare i burzyć niepotrzebne. Płacił jednak mało. Wielki mistrz zapisał, że ziemia jest tam „crank”. Dziś to niemieckie słowo znaczy „chora”. Wtedy znaczyło przede wszystkim „słaba”. Zamiast zwykłej daniny wystarczył więc korzec owsa od włóki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-![„Ziemia tam jest chora”](assets/przywilej1367.webp)
+![„Rola jest tam słaba”](assets/przywilej1367.webp)
 
 Przywilej w wydaniu Paula Panskego z 1921 roku. W połowie tekstu słowa „der ackir doselbist crank ist”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Rzeka z lodowca
 
-Dlaczego ziemia w Gockowie była „chora”? Może przez lodowiec. W 1933 roku geograf Horst-Gotthard Ost opisał, jak pod koniec epoki lodowej płynęła tędy woda z topniejącego lodu. Szła z północy i z północnego wschodu i niosła piasek. Koło Gockowa trafiła na wyższy teren. Nie dała rady go zasypać, więc podcięła mu brzeg. Została po niej stroma krawędź, wysoka na piętnaście do dwudziestu metrów. [74](https://archive.org/details/IA41544325_0137/page/n17)
+Dlaczego ziemia w Gockowie była słaba? Może przez lodowiec. W 1933 roku geograf Horst-Gotthard Ost opisał, jak pod koniec epoki lodowej płynęła tędy woda z topniejącego lodu. Szła z północy i z północnego wschodu i niosła piasek. Koło Gockowa trafiła na wyższy teren. Nie dała rady go zasypać, więc podcięła mu brzeg. Została po niej stroma krawędź, wysoka na piętnaście do dwudziestu metrów. [74](https://archive.org/details/IA41544325_0137/page/n17)
 
 ### Gdzie jest to jezioro?
 
