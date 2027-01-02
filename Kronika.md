@@ -362,13 +362,19 @@ Dyrektor Tadeusz Sroczyński opowiadał, że plony wzrosły w dwa lata dwukrotn
 
 W lipcu 1971 roku Katarzyna Podstawska, oborowa z Gockowa, pojechała do Belwederu. Dostała Złoty Krzyż Zasługi. Gazeta pisała, że „wyróżnia się sumiennością i pracowitością”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063) Rok wcześniej PGR szukał dwóch osób do pracy w oborze, „najlepiej z jednej rodziny”. Zachęcał: „szkoła i sklep na miejscu”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70573)
 
+### Praktyka po szkole rolniczej
+
+W czerwcu 1971 roku gazeta chwaliła PGR-y z powiatu człuchowskiego. Gockowo było wśród czterech, które miały zakończyć rok z wysokim wynikiem. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71075)
+
+W sierpniu zapowiedziano, że w Gockowie i w [Bińczu](https://adamzorib.github.io/bincze/) powstaną ośrodki dla młodych ludzi po szkołach rolniczych. Mieli przez jedenaście miesięcy uczyć się pracy w dużym gospodarstwie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) Czy ktoś do Gockowa przyjechał, nie wiemy.
+
 ### Z Wyczech do Rzeczenicy
 
 31 grudnia 1971 roku Gockowo zmieniło urząd. Do tej pory należało do gromady w [Wyczechach](https://adamzorib.github.io/wyczechy/), odtąd do gromady w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Razem z nim przeszły Gockówko i Zalesie. [56](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 ### Konkurs, park i kombajniści
 
-W 1972 roku Gockowo znalazło się wśród czterech najlepszych w swojej grupie w wojewódzkim konkursie na porządek w gospodarstwach. W tym samym konkursie czternastu dyrektorów ukarano za rażące zaniedbania. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) W listopadzie tego roku dyrektor innego PGR mówił dziennikarzowi, że w Gockowie i [Bińczu](https://adamzorib.github.io/bincze/) odnawiają parki sami i większość prac mają na ukończeniu. U niego dopiero zaczynano. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72133) W 1973 roku dwaj pracownicy z Gockowa byli wśród najlepszych kombajnistów ziemniaczanych w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
+W 1972 roku Gockowo znalazło się wśród czterech najlepszych w swojej grupie w wojewódzkim konkursie na porządek w gospodarstwach. W tym samym konkursie czternastu dyrektorów ukarano za rażące zaniedbania. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72526) W listopadzie tego roku dyrektor innego PGR mówił dziennikarzowi, że w Gockowie i Bińczu odnawiają parki sami i większość prac mają na ukończeniu. U niego dopiero zaczynano. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72133) W 1973 roku dwaj pracownicy z Gockowa byli wśród najlepszych kombajnistów ziemniaczanych w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
 
 ### „Pomóżcie odzyskać mój skarb”
 
@@ -386,7 +392,7 @@ Kiedy PGR upadł, zostały mieszkania i mało pracy. Zimą 2001 roku dzieci z�
 
 W lipcu 2002 roku 44 dzieci dawnych pracowników PGR z gminy Rzeczenica było na dwutygodniowych koloniach nad morzem, w Jastrzębiej Górze. Pojechały też dzieci z Gockowa. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404)
 
-W 2007 roku radny z Zalesia mówił, że w wakacje nie dociera do jego wsi żaden autobus. Chciał, żeby autobus ze Świdwina zjeżdżał cztery kilometry z drogi i zabierał ludzi z Zalesia i Gockowa. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Czy się udało, nie wiemy. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+W 2007 roku radny z Zalesia mówił, że w wakacje nie dociera do jego wsi żaden autobus. Chciał, żeby autobus ze Świdwina zjeżdżał cztery kilometry z drogi i zabierał ludzi z Zalesia i Gockowa. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Czy się udało, nie wiemy. W 2010 roku sołtys mówiła, że przydałby się plac zabaw. Chodnik był już w planach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Jej sołectwo obejmowało pięć miejscowości i miało na rok 1500 złotych. Starczało na zabawy dla dzieci i Dzień Kobiet. Marzyła o świetlicy w Gockowie, bo „to jest takie centrum naszego sołectwa”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Żurawie
 
@@ -395,6 +401,10 @@ Wiosną 2005 roku fotograf przyrody z [Biernatki](https://adamzorib.github.io/b
 ### Wiadro i wiader
 
 Na początku tego wieku ziemię w Gockowie zaczął uprawiać rolnik z Francji. Robił to ekologicznie. W 2006 roku opowiedział gazecie, że uczy się polskiego ze słownikiem i nawet to nie jest proste: „Usłyszę na przykład słowo wiader i nie wiem, że chodzi o odmienione słowo wiadro”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
+
+### Rury dla pięciu wsi
+
+W 2006 roku gmina Rzeczenica budowała kanalizację dla Gockowa, [Breńska](https://adamzorib.github.io/brensk/#woda2006), Zalesia, [Olszanowa](https://adamzorib.github.io/olszanowo/#wodociag) i Garska. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Miała na wszystko niecałe 12 milionów złotych, a ta jedna budowa miała kosztować prawie cztery. Bez Unii Europejskiej, napisała gazeta, mogłaby „jedynie pomarzyć o takich wydatkach”. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81564) W październiku gmina podała, że prace są na ukończeniu. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 ### Pałac do wzięcia
 
@@ -498,6 +508,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1971** — Złoty Krzyż Zasługi dla Katarzyny Podstawskiej. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71063)
 
+**VIII 1971** — Zapowiedź ośrodka dla absolwentów szkół rolniczych. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+
 **31 XII 1971** — Gockowo przechodzi z gromady Wyczechy do Rzeczenicy. [56](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **1985** — List do gazety o zaginionym radiu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
@@ -507,6 +519,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2001** — Dzieci jadą na bal przebierańców. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
 **1 IV 2005** — Gazeta pisze o żurawiach. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+
+**X 2006** — Gmina: kanalizacja na ukończeniu. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 **7 V 2010** — Pałac po dwóch nieudanych przetargach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
@@ -1025,6 +1039,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Westpreussisches Güter-Adressbuch, Szczecin 1903, s. 142–143](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
    Ta sama księga co w źródle „Güter-Adreßbuch der Provinz Westpreußen, 1903” z tej listy, tu z adresem właściwej strony. Gotzkau: Ida von Münchow, dzierżawca W. Camminer z Hammerstein, 802 ha, 91 sztuk bydła, 636 owiec. Liczby są na stronie lewej, nazwiska na prawej. Przedmowa jest z listopada 1902 roku, więc liczby nie są młodsze. — Odczyt ze skanu · I 2027
+
+115. [„Głos Koszaliński”, nr 165 (5921), około 14 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71075) · PL  
+   S. 3: „Gdy dostrzega się potrzeby ludzi”. O PGR-ach powiatu człuchowskiego, także o Gockowie. — Tekst rozpoznany maszynowo · I 2027
+
+116. [„Głos Słupski”, nr 236 (5992), około 24 VIII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) · PL  
+   S. 3: „Ośrodki stażowe czekają!”. Zapowiedź ośrodków między innymi w Bińczu i Gockowie. — Tekst rozpoznany maszynowo · I 2027
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 I 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81564) · PL  
+   S. 3: budżet gminy Rzeczenica i plan budowy kanalizacji. — Tekst rozpoznany maszynowo · I 2027
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   S. 28: gmina Rzeczenica o swoich inwestycjach. Kanalizacja dla Breńska, Gockowa, Zalesia, Olszanowa i Garska. — Tekst rozpoznany maszynowo · I 2027
 
 ## O opracowaniu
 
