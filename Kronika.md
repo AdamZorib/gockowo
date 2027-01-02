@@ -344,7 +344,7 @@ Nie mamy sprawdzonej relacji z lutego 1945 roku, kiedy przez okolicę przeszed
 
 ### Gockowy
 
-Po wojnie urzędnicy zapisali wieś jako Gockowy. [55](https://jbc.bj.uj.edu.pl/) W dawnym majątku powstał PGR, czyli państwowe gospodarstwo rolne. W pałacu były biura i mieszkania, a raz w miesiącu odprawiano tam mszę. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+Po wojnie urzędnicy zapisali wieś jako Gockowy. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14) W dawnym majątku powstał PGR, czyli państwowe gospodarstwo rolne. W pałacu były biura i mieszkania, a raz w miesiącu odprawiano tam mszę. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Koniec kościoła
 
@@ -846,7 +846,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 54. [Reichstelefonbuch 1942](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
    „v. Münchowsche Gutsverw., Gotzkau” i „v. Münchow, J., Gutsverw., Richenwalde”. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Szczeciński Dziennik Wojewódzki, nr 7, 28 IV 1947](https://jbc.bj.uj.edu.pl/) · PL  
+55. [Szczeciński Dziennik Wojewódzki, nr 7, 28 IV 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14) · PL  
    Nazwa „Gockowy” w spisie miejscowości. — Tekst rozpoznany maszynowo · XII 2026
 
 56. [Dziennik Urzędowy WRN w Koszalinie, nr 9 z 1971, poz. 81](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
