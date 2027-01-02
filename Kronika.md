@@ -38,7 +38,7 @@ Wygląda na to, że jezioro z przywileju powoli zarosło, a resztę wody odpro
 
 ![Bagno z oczkami wody](assets/schroetter.webp)
 
-Mapa Schroettera. Na północny wschód od wsi rozległe mokradło, z którego płynie struga. To najpewniej resztki jeziora. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Mapa Schroettera. Na północny wschód od wsi rozległe mokradło, z którego płynie struga. To najpewniej resztki jeziora. Skan: David Rumsey Map Collection, [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/deed.pl). [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ![Seebruch, czyli jeziorne bagno](assets/seebruch1935.webp)
 
@@ -738,7 +738,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 113–114, nr 1282: cztery działy Gotzkau, A–D; w dziale D „v. Beker-Gotzkowski”. — Odczyt ze skanu · XII 2026
 
 14. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, Berlin 1806](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802. Gotzkau, na północny wschód bagno z oczkami wody. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802. Gotzkau, na północny wschód bagno z oczkami wody. Skan: David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries, licencja CC BY-NC-SA 3.0, przez serwis Mapster. Na stronie jest pomniejszony wycinek. — Odczyt ze skanu · XII 2026
 
 15. [A. Szutowicz, artykuł o generale Prądzyńskim, Biuletyn „Kawaliera”, nr 4/2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) · PL  
    Życiorys Franza Theodora von Prondzynskiego za M. Dzięcielskim, Pomorskie sylwetki, s. 147–149. — Tekst rozpoznany maszynowo · XII 2026
