@@ -174,7 +174,7 @@ Mężczyźni w tej rodzinie umierali wcześnie. W 1880 roku w domu w Gockow
 
 Majątek prowadziła wdowa Ida, córka generała. [41](https://archive.org/details/WestPrussia-AddressBooks) Syn Adalbert zmarł w 1911 roku i dwór przejęła jego żona Else. [49](https://archive.org/details/gothaischesgenea1919goth/page/n620/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/gockowo.html) Dwa razy z rzędu dwór zostawał więc w rękach wdowy.
 
-Majątkiem kierowali też zarządcy. W 1892 roku jeden z nich, porucznik Loeschke, kupił majątek w Małej Kloni za 135 tysięcy marek. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_211_245966)
+Majątkiem kierowali też zarządcy. W 1892 roku jeden z nich, porucznik Loeschke, kupił majątek w Małej Kloni za 135 tysięcy marek. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_211_245966) Później Ida von Münchow oddała majątek w dzierżawę. Księga adresowa wydana w 1903 roku podaje, że dzierżawił go W. Camminer z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Na 802 hektarach trzymano 91 sztuk bydła i aż 636 owiec. [114](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 ### Dwie klacze na sprzedaż
 
@@ -1022,6 +1022,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [Deutscher Reichsanzeiger, 30 IV 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) · DE  
    S. 38: pierwsza spółka rzeźni, jedenastu wspólników. Kierują nią Adalbert von Münchow i Max Gause. — Odczyt ze skanu · XII 2026
+
+114. [Westpreussisches Güter-Adressbuch, Szczecin 1903, s. 142–143](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
+   Ta sama księga co w źródle „Güter-Adreßbuch der Provinz Westpreußen, 1903” z tej listy, tu z adresem właściwej strony. Gotzkau: Ida von Münchow, dzierżawca W. Camminer z Hammerstein, 802 ha, 91 sztuk bydła, 636 owiec. Liczby są na stronie lewej, nazwiska na prawej. Przedmowa jest z listopada 1902 roku, więc liczby nie są młodsze. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
